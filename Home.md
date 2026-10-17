@@ -12,4 +12,10 @@
 | Elizabeth Farrell | ehfarrel | elizzy-frl|
 | Juan Rojas | jmrojas | jmrojas17 |
 
+***
+
 ## Project Milestones 
+
+### Project Part 2 Deliverables
+
+
