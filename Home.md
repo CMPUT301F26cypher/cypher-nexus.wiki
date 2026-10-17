@@ -1,7 +1,7 @@
 # Welcome to the cypher-nexus wiki!
 
 ## Team Members 
-***
+
 
 | Name          |     CCID      |Github Username |
 | ------------- | ------------- | ------------- |
