@@ -1,1 +1,13 @@
 # Welcome to the cypher-nexus wiki!
+
+## Team Members 
+***
+
+| Name          |     CCID      |Github Username |
+| ------------- | ------------- | ------------- |
+|  Alexander Taschuk |  amtaschu | 
+| Arpit Shukla  | ashukla3  | arpitcodes11 |
+| Cesar Santamaria | cesantam | cesantam |
+| Dominic Reyes | dcreyes1 | dcreyes1|
+| Elizabeth Farrell | ehfarrel | elizzy-frl|
+| Juan Rojas | jmrojas | jmrojas17 |
