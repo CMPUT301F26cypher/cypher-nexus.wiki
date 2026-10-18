@@ -19,4 +19,5 @@
 ### Project Part 2 Deliverables
 
 - [Product Backlog](Product-Backlog)
+- [Object Oriented Analysis: CRC Cards](Object Oriented Analysis: CRC Cards)
 
