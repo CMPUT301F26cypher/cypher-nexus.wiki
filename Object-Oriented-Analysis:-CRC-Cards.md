@@ -56,37 +56,35 @@
 | ------------- | ------------- |
 | Load and save schedules and reservations. Prevent conflicting or duplicate bookings. | Campsite, AvailabilitySchedule, Reservation, ReservationController |
 
-### 3.  QR Code Scanning
 
-| Class | QR Code |
+## QR Code Scanning
+
+### CRC 01 — QR Code
+
+| Responsibilities | Collaborators |
 |---|---|
-| Responsibilities | Identify associated campsite<br>Access campsite details<br>Generate unique QR code |
-| Collaborators | Campsite |
+| Identify associated campsite. Access campsite details. Generate unique QR code. | Campsite |
 
 ### CRC 02 — Campsite
 
-| Class | Campsite |
+| Responsibilities | Collaborators |
 |---|---|
-| Responsibilities | Store information about campsites<br>Provide campsite information |
-| Collaborators | None |
+| Store information about campsites. Provide campsite information. | None |
 
 ### CRC 03 — Entrant
 
-| Class | Entrant |
+| Responsibilities | Collaborators |
 |---|---|
-| Responsibilities | Scan QR code<br>View campsite details |
-| Collaborators | QR Code, Campsite |
+| Scan QR code. View campsite details. | QR Code, Campsite |
 
-### CRC 04 — Campsite Owner
+### CRC 04 — CampsiteOwner
 
-| Class | Campsite Owner |
+| Responsibilities | Collaborators |
 |---|---|
-| Responsibilities | Manage campsites<br>View/access lottery<br>Access promotional code |
-| Collaborators | Campsite, QR Code, Lottery |
+| Manage campsites. View/access lottery. Access promotional code. | Campsite, QR Code, Lottery |
 
-### CRC 05 — Lottery
+### CRC 5 — Lottery
 
-| Class | Lottery |
+| Responsibilities | Collaborators |
 |---|---|
-| Responsibilities | Manage lottery status<br>Maintain registration activity |
-| Collaborators | None |
+| Manage lottery status. Maintain registration activity. | None |
