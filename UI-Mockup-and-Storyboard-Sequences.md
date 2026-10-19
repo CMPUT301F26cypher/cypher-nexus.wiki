@@ -8,4 +8,4 @@
 
 ### Screen 2: Scanning QR Code and Viewing Campsite Details, active/inactive and camp owner view
 
-<img width="2818" height="2102" alt="UI QR CODE" src="https://github.com/user-attachments/assets/6db01ad7-82a5-4702-a734-ed4bf1d1c02b" />
+<img  alt="UI QR CODE" src="https://github.com/user-attachments/assets/6db01ad7-82a5-4702-a734-ed4bf1d1c02b" />
