@@ -83,7 +83,7 @@
 |---|---|
 | Manage campsites. View/access lottery. Access promotional code. | Campsite, QR Code, Lottery |
 
-### CRC 5 — Lottery
+### CRC 05 — Lottery
 
 | Responsibilities | Collaborators |
 |---|---|
