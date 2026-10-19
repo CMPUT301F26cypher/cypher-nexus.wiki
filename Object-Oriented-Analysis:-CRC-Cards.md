@@ -1,3 +1,29 @@
+## Pooling System
+
+### CRC 01 - PoolingSystem
+
+| Responsibilities | Collaborators |
+| ---------------- | ------------- |
+|Manages the flow of the pooling system|  OwnerSelectCampsite|
+
+### CRC 02 - OwnerSelectCampsite
+
+| Responsibilities | Collaborators |
+| ---------------- | ------------- |
+|Allows an owner to select one of their campsites to begin a draw| PoolingSystem, UserData|
+
+### CRC 03 - EntrantLottery
+
+| Responsibilities | Collaborators |
+| ---------------- | ------------- |
+|Randomly draws 5 entrants. If less than 5 entrants simply select all entrants. Communicate to entrants that they have been selected | PoolingSystem, OwnerSelectCampsite, WaitingList|
+
+### CRC 04 - WaitingList
+
+| Responsibilities | Collaborators |
+| ---------------- | ------------- |
+|The list of entrants to a specific campsites lottery| PoolingSystem, EntrantLottery|
+
 ## Availability Schedule
 
 ### CRC 01 — Campsite
