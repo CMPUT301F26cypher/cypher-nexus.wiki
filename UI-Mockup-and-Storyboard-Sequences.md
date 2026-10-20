@@ -1,12 +1,16 @@
 ## Availability Schedule
 
-### Screen 1: Setting Dates and Managing Bookings
+### Availability Schedule: Setting Dates and Managing Bookings
 
 ![Setting Dates and Managing Bookings](https://github.com/user-attachments/assets/8b2a3631-07f5-4e81-9f7c-b72e835a11a3)
 
+### Entrant: Choosing Dates, Booking and Cancellation
+
+![Choosing Dates, Booking and Cancellation](https://github.com/user-attachments/assets/feae47a7-7f50-4375-9e10-d933b1fa0ad9)
+
 ## QR Code Scanning
 
-### Screen 2: Scanning QR Code and Viewing Campsite Details, active/inactive and camp owner view
+### Screen: Scanning QR Code and Viewing Campsite Details, active/inactive and camp owner view
 
 <img  alt="UI QR CODE" src="https://github.com/user-attachments/assets/6db01ad7-82a5-4702-a734-ed4bf1d1c02b" />
 
