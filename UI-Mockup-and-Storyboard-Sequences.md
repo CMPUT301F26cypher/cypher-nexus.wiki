@@ -10,8 +10,8 @@
 ## QR Code Scanning
 
 ### Entrant: Scanning QR Code and Viewing Campsite Details, active/inactive and camp owner view
+<img  alt="UI QR CODE" src="https://github.com/user-attachments/assets/c6727193-1fd4-4b2b-8297-805a7ac41d6e" />
 
-<img  alt="UI QR CODE" src="https://github.com/user-attachments/assets/6db01ad7-82a5-4702-a734-ed4bf1d1c02b" />
 
 ## Multi-User Interaction
 
