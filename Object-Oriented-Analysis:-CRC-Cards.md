@@ -138,7 +138,7 @@
 ### CRC 05 - CampsiteController 
 | Responsibilities | Collaborators |
 |---|---|
-| Display uploaded images for admin view| CampsiteRepository|
+| Campsite Image Selection| CampsiteRepository|
 | Request Campsite Image uploads and updates| ImageRepository|
 
 ## Multi-User Interaction
