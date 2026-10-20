@@ -10,7 +10,7 @@
 
 ## QR Code Scanning
 
-### Screen: Scanning QR Code and Viewing Campsite Details, active/inactive and camp owner view
+### Entrant: Scanning QR Code and Viewing Campsite Details, active/inactive and camp owner view
 
 <img  alt="UI QR CODE" src="https://github.com/user-attachments/assets/6db01ad7-82a5-4702-a734-ed4bf1d1c02b" />
 
