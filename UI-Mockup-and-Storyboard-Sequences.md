@@ -29,14 +29,14 @@
 ## Upload Image
 
 ### User Profile - Profile Image Upload
-<img width="1125" height="645" alt="User Profile (1)" src="https://github.com/user-attachments/assets/f3a43eb6-697e-40e7-ae8d-d596b025fdb9" />
+<img width="1125" height="645" alt="User Profile (2)" src="https://github.com/user-attachments/assets/045e7180-e079-4c8e-ba30-fd8450a2c3e0" />
 
 ### Campsite Creation - Promo Image Upload
-<img width="1125" height="645" alt="Campsite Promo Image (1)" src="https://github.com/user-attachments/assets/2ced9fc1-9465-43fe-ba1c-62ff7099e2d3" />
+<img width="1125" height="645" alt="Campsite Promo Image (2)" src="https://github.com/user-attachments/assets/150d4943-3ccb-4748-825b-17471192e1a5" />
 
 
 ### Adminstrator Image Management
-<img width="1300" height="640" alt="AdminImage" src="https://github.com/user-attachments/assets/4a18d42b-d88c-460c-ad6c-1133a88293f7" />
+<img width="1300" height="640" alt="Admin Image(2)" src="https://github.com/user-attachments/assets/20b79c10-bf8b-443d-a484-7e008df5d689" />
 
 
 ## Geolocation
