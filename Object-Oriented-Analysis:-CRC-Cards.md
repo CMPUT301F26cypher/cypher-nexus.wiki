@@ -94,23 +94,23 @@
 ### CRC 01 - ImageRepository
 | Responsibilities | Collaborators |
 |---|---|
-| Upload images to firebase | FirebaseStorage, CampsiteRepository|
-| Remove Image  |  |
+| Upload images to firebase | FirebaseStorage|
+| Remove Image  | CampsiteRepository |
 | Retrieve uploaded Images| |
 
 
 ### CRC 02 - CampsiteRepository
 | Responsibilities | Collaborators |
 |---|---|
-| Store and Retrieve campsite information | Campsite, ImageRepository|
-| Update campsite information and image references  |  |
+| Store and Retrieve campsite information | Campsite |
+| Update campsite information and image references  | ImageRepository |
 
 
 ### CRC 03 - ImageController
 | Responsibilities | Collaborators |
 |---|---|
-| Retrieve list of uploaded images| ImageRepositroy, ImageManagementScreen|
-| Handle admin image removal|  |
+| Retrieve list of uploaded images| ImageRepository |
+| Handle admin image removal| ImageManagementScreen |
 | Coordinate confirmation and deletion| |
 
 ### CRC 04 - ImageManagementScreen
