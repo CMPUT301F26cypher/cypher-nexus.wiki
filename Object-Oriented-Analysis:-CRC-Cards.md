@@ -89,7 +89,7 @@
 |---|---|
 | Manage lottery status. Maintain registration activity. | None |
 
-##Firebase Integration
+## Firebase Integration
 
 ### CRC 01 - CampsiteRepository
 | Responsibilities | Collaborators |
