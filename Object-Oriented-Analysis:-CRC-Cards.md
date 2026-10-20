@@ -88,3 +88,38 @@
 | Responsibilities | Collaborators |
 |---|---|
 | Manage lottery status. Maintain registration activity. | None |
+
+## Image Upload
+
+### CRC 01 - ImageRepository
+| Responsibilities | Collaborators |
+|---|---|
+| Upload images to firebase | FirebaseStorage, CampsiteRepository|
+| Remove Image  |  |
+| Retrieve uploaded Images| |
+
+
+### CRC 02 - CampsiteRepository
+| Responsibilities | Collaborators |
+|---|---|
+| Store and Retrieve campsite information | Campsite, ImageRepository|
+| Update campsite information and image references  |  |
+
+
+### CRC 03 - ImageController
+| Responsibilities | Collaborators |
+|---|---|
+| Retrieve list of uploaded images| ImageRepositroy, ImageManagementScreen|
+| Handle admin image removal|  |
+| Coordinate confirmation and deletion| |
+
+### CRC 04 - ImageManagementScreen
+| Responsibilities | Collaborators |
+|---|---|
+| Display uploaded images for admin view| ImageController|
+| Allow admin to select images|  |
+| Display selection/removal confirmation| |
+
+
+
+
