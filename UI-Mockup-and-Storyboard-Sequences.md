@@ -39,3 +39,8 @@
 <img width="1125" height="645" alt="AdminImage" src="https://github.com/user-attachments/assets/4a18d42b-d88c-460c-ad6c-1133a88293f7" />
 
 
+## Geolocation
+<img width="480" height="286" alt="Screenshot 2026-10-20 at 2 24 01 PM" src="https://github.com/user-attachments/assets/3a4a73ce-d7f2-427e-841f-4c410e92a1db" />
+
+
+
