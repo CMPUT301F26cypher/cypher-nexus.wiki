@@ -26,3 +26,8 @@
 ### Administrator Screen
 
 <img width="1007" height="770" alt="Screenshot 2026-10-19 200038" src="https://github.com/user-attachments/assets/5d66242a-b5ff-458b-becb-ac4ab193ade0" />
+
+
+## Map View
+
+<img width="480" height="286" alt="Screenshot 2026-10-20 at 2 24 01 PM" src="https://github.com/user-attachments/assets/a3f889a1-7e64-4549-83bf-64e50ef302d5" />
