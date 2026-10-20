@@ -98,28 +98,30 @@
 | Remove Image  | CampsiteRepository |
 | Retrieve uploaded Images| |
 
-
 ### CRC 02 - CampsiteRepository
 | Responsibilities | Collaborators |
 |---|---|
 | Store and Retrieve campsite information | Campsite |
 | Update campsite information and image references  | ImageRepository |
 
-
 ### CRC 03 - ImageController
 | Responsibilities | Collaborators |
 |---|---|
 | Retrieve list of uploaded images| ImageRepository |
-| Handle admin image removal| ImageManagementScreen |
+| Handle admin image removal| |
 | Coordinate confirmation and deletion| |
 
-### CRC 04 - ImageManagementScreen
+### CRC 04 - UserProfileController 
 | Responsibilities | Collaborators |
 |---|---|
-| Display uploaded images for admin view| ImageController|
-| Allow admin to select images|  |
-| Display selection/removal confirmation| |
+| Handle Entrant image profile selection| ImageRepository|
+| Coordinate updating the entrant's profile image reference| UserRepository |
 
+### CRC 05 - CampsiteController 
+| Responsibilities | Collaborators |
+|---|---|
+| Display uploaded images for admin view| CampsiteRepository|
+| Request Campsite Image uploads and updates| ImageRepository|
 
 ## Multi-User Interaction
 
