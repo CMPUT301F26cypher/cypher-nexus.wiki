@@ -9,3 +9,16 @@
 ### Screen 2: Scanning QR Code and Viewing Campsite Details, active/inactive and camp owner view
 
 <img  alt="UI QR CODE" src="https://github.com/user-attachments/assets/6db01ad7-82a5-4702-a734-ed4bf1d1c02b" />
+
+## Multi-User Interaction
+
+### Entrant Screen
+
+<img width="1002" height="1102" alt="Screenshot 2026-10-19 200011" src="https://github.com/user-attachments/assets/70cedd2b-b1b2-43c5-b7f3-1c272d33ad9a" />
+
+### Campsite Owner Screen
+<img width="1316" height="783" alt="Screenshot 2026-10-19 200031" src="https://github.com/user-attachments/assets/f207ed27-1c95-4b02-9741-d813f5cf8d87" />
+
+### Administrator Screen
+
+<img width="1007" height="770" alt="Screenshot 2026-10-19 200038" src="https://github.com/user-attachments/assets/5d66242a-b5ff-458b-becb-ac4ab193ade0" />
