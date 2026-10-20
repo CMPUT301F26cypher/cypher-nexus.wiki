@@ -2,12 +2,11 @@
 
 ### Owner: Setting Dates and Managing Bookings
 
-![Setting Dates and Managing Bookings](https://github.com/user-attachments/assets/8b2a3631-07f5-4e81-9f7c-b72e835a11a3)
+![Setting Dates and Managing Bookings](https://github.com/user-attachments/assets/f18c7e46-1061-4963-aeb0-8d519036bcc4)
 
 ### Entrant: Choosing Dates, Booking and Cancellation
 
-![Choosing Dates, Booking and Cancellation](https://github.com/user-attachments/assets/feae47a7-7f50-4375-9e10-d933b1fa0ad9)
-
+![Choosing Dates, Booking and Cancellation](https://github.com/user-attachments/assets/b2ae33cc-d0f6-41cb-a96c-ab9ef8a9e367)
 ## QR Code Scanning
 
 ### Entrant: Scanning QR Code and Viewing Campsite Details, active/inactive and camp owner view
