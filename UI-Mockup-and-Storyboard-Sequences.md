@@ -36,7 +36,7 @@
 
 
 ### Adminstrator Image Management
-<img width="1200" height="640" alt="AdminImage" src="https://github.com/user-attachments/assets/4a18d42b-d88c-460c-ad6c-1133a88293f7" />
+<img width="1300" height="640" alt="AdminImage" src="https://github.com/user-attachments/assets/4a18d42b-d88c-460c-ad6c-1133a88293f7" />
 
 
 ## Geolocation
