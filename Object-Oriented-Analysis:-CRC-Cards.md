@@ -121,5 +121,69 @@
 | Display selection/removal confirmation| |
 
 
+## Multi-User Interaction
+
+### CRC 01 - User
+| Responsibilities | Collaborators |
+|---|---|
+| Knowing the device ID and name| Role|
+| Knows its set of roles| AuthService |
+| Reports what role it currently has| Permissions|
+
+### CRC 02 - Entrant
+| Responsibilities | Collaborators |
+|---|---|
+| Default role give to a user| AuthService|
+| can browse, join and leave waitlists, reserve| |
+| cant access admin actions| Permissions|
+
+### CRC 03 - User
+| Responsibilities | CampsiteOwner |
+|---|---|
+| Register and update their campsite| AuthService|
+| View and update campsite details| |
+| Create and update lotteries, waitlists, and reservations| Permissions|
+|Can't access admin actions| Permissions|
+
+### CRC 04 - Role
+| Responsibilities | Collaborators |
+|---|---|
+| Names each kind of action in the system| User|
+| Lets a user have more than one role| |
+
+### CRC 05 - Administrator
+| Responsibilities | Collaborators |
+|---|---|
+| is granted; the user can't chose to be an admin| AuthService|
+| can browse and remove campsites, profiles, images, and owners| Permissions|
+| can review logs| Permissions|
+| can act as an owner and/or entrant with the same profile||
+
+### CRC 06 - AuthService
+| Responsibilities | Collaborators |
+|---|---|
+| Identifies the user by deivce| User|
+| Creates a new user with the entrant role at first| UserRepository|
+| Loads the user's role after identification| Role|
+| Gives or revokes a role||
+| Knows the current user and current role for the session||
+
+### CRC 07 - Permissions
+| Responsibilities | Collaborators |
+|---|---|
+| Knows which roles can perform what actions| Role|
+| Makes sure that an owner can only edit their own campsite| Campsite|
+| The place where you can change access rules||
+
+### CRC 08 - UserRepository
+| Responsibilities | Collaborators |
+|---|---|
+| Saves and loads the users and their role set| User|
+| Finds a user by device ID| AuthService|
+
+
+
+
+
 
 
