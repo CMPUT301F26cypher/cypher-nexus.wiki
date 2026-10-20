@@ -36,5 +36,6 @@
 
 
 ### Adminstrator Image Management
+<img width="1125" height="645" alt="AdminImage" src="https://github.com/user-attachments/assets/4a18d42b-d88c-460c-ad6c-1133a88293f7" />
 
 
