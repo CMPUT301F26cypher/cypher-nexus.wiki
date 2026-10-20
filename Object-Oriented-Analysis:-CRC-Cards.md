@@ -104,9 +104,8 @@
 |---|---|
 | Save and retrieve availability schedules | Reservation |
 | Update stored reservation information and status | AvailabilitySchedule |
-| Convert documents in firestore to Reservation objects| Campsite |
-| Listen for reservation changes | ReservationController |
-|  | FirebaseFirestore |
+| Convert documents in firestore to Reservation objects| ReservationController |
+| Listen for reservation changes | FirebaseFirestore |
 
 ## Image Upload
 
