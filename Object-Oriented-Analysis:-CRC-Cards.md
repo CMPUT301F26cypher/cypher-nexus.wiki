@@ -89,12 +89,31 @@
 |---|---|
 | Manage lottery status. Maintain registration activity. | None |
 
+##Firebase Integration
+
+### CRC 01 - CampsiteRepository
+| Responsibilities | Collaborators |
+|---|---|
+| Save and retrieve campsite information | Campsite |
+| Update or delete campsite on request | CampsiteController |
+| Convert documents in firestore to Campsite objects| FirebaseFirestore |
+| Listen for campsite changes |  |
+
+### CRC 02 - ReservationRepository
+| Responsibilities | Collaborators |
+|---|---|
+| Save and retrieve availability schedules | Reservation |
+| Update stored reservation information and status | AvailabilitySchedule |
+| Convert documents in firestore to Reservation objects| Campsite |
+| Listen for reservation changes | ReservationController |
+|  | FirebaseFirestore |
+
 ## Image Upload
 
 ### CRC 01 - ImageRepository
 | Responsibilities | Collaborators |
 |---|---|
-| Upload images to firebase | FirebaseStorage|
+| Upload images to firebase | FirebaseStorage |
 | Remove Image  | CampsiteRepository |
 | Retrieve uploaded Images| |
 
