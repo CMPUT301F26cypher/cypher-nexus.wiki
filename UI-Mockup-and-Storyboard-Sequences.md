@@ -27,7 +27,10 @@
 
 <img width="1007" height="770" alt="Screenshot 2026-10-19 200038" src="https://github.com/user-attachments/assets/5d66242a-b5ff-458b-becb-ac4ab193ade0" />
 
+## Upload Image
 
-## Map View
+### User Profile - Profile Image Upload
+<img width="1100" height="650" alt="Upload Image Profile" src="https://github.com/user-attachments/assets/f0f73864-ad44-4700-9deb-464f8859fbe7" />
 
-<img width="480" height="286" alt="Screenshot 2026-10-20 at 2 24 01 PM" src="https://github.com/user-attachments/assets/a3f889a1-7e64-4549-83bf-64e50ef302d5" />
+
+
