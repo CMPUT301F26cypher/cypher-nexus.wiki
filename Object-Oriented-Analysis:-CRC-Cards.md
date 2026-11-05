@@ -202,9 +202,36 @@
 | Saves and loads the users and their role set| User|
 | Finds a user by device ID| AuthService|
 
+## MODELS
 
+### User
+| Responsibilities | Collaborators |
+|---|---|
+| Holds user ID| UserRepository|
+| Holds name, phone, email| Role|
+| Holds assigned role| |
+| Holds image url| |
 
+### Role
+| Define roless: Entrant, Owner, Admin| User |
 
+### Campsite
+| Holds campsite ID| CampsiteRepository |
+| Holds owner ID| |
+| Holds location| |
+| Holds description||
+| Holds rules||
+| Holds campsite images||
 
+### Lottery 
+| Holds open status||
+| Holds capacity||
+
+### Notification
+| Holds timestamp||
+| Holds message||
+| Holds sender ID||
+| Holds receiver ID|
+| Holds notificaiton ID||
 
 
