@@ -213,9 +213,13 @@
 | Holds image url| |
 
 ### Role
+| Responsibilities | Collaborators |
+|---|---|
 | Define roless: Entrant, Owner, Admin| User |
 
 ### Campsite
+| Responsibilities | Collaborators |
+|---|---|
 | Holds campsite ID| CampsiteRepository |
 | Holds owner ID| |
 | Holds location| |
@@ -224,10 +228,14 @@
 | Holds campsite images||
 
 ### Lottery 
+| Responsibilities | Collaborators |
+|---|---|
 | Holds open status||
 | Holds capacity||
 
 ### Notification
+| Responsibilities | Collaborators |
+|---|---|
 | Holds timestamp||
 | Holds message||
 | Holds sender ID||
