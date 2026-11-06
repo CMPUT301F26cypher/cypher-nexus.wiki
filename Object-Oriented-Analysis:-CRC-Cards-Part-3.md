@@ -39,7 +39,18 @@
 ### Reservation
 | Responsibilities | Collaborators |
 |---|---|
-| Holds status|LotteryRepository|
+| Holds entrant ID| ReservationRepository|
+| Holds campsite ID||
+| Holds reservation ID||
+| Holds reservation status||
+| Holds occupied dates||
+
+### AvailabilitySchedule
+| Responsibilities | Collaborators |
+|---|---|
+| Holds available days| ReservationRepository|
+| Holds unavilable days||
+| Holds booked dates for a campsite||
 
 ### Notification
 | Responsibilities | Collaborators |
