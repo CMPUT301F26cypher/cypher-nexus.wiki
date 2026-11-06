@@ -22,7 +22,7 @@ Create account screen, setting up login, setting up differences between the role
 CreateAccountScreen.kt
 - Users can create an account as a regular user(entrant) or a campsite owner
 - They need to put their name, email, phone, and password
-- Password must be > 8 characters
+- Password must be >= 8 characters
 
 Role.kt
 - An enum class that holds the types of roles (Entrant, Owner, Admin)
