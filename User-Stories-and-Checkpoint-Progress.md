@@ -43,14 +43,14 @@ The checked availability and booking stories cover the single-campsite demo. [Pr
 | US 02.01.04 | As a campsite owner, I want to open my listing and review its details. | Low | 2 | Yes | |
 | US 02.02.01 | As a campsite owner, I want the app to generate a unique QR code that opens my campsite listing. | Medium | 3 | No | |
 | US 02.03.01 | As a campsite owner, I want to see all the campsites I own in one list. | Low | 2 | Yes | |
-| US 02.04.01 | As a campsite owner, I want to put one campsite into a lottery for a set period. | Medium | 5 | Yes | |
+| US 02.04.01 | As a campsite owner, I want to put one campsite into a lottery for a set period. | Medium | 5 | No | |
 | US 02.04.02 | As a campsite owner, I want to include several of my campsites in one lottery for a set period. | High | 5 | No | |
 | US 02.04.03 | As a campsite owner, I want to choose when entrants can register for my lottery. | Medium | 3 | Yes | |
 | US 02.04.04 | As a campsite owner, I want to choose when lottery winners can book. | Medium | 3 | Yes | |
 | US 02.04.05 | As a campsite owner, I want to choose how many entrants the lottery selects. | Medium | 2 | Yes | ✅ |
 | US 02.04.06 | As a campsite owner, I want to update an existing lottery listing. | High | 5 | No | |
 | US 02.04.07 | As a campsite owner, I want the option to limit the size of my lottery waiting list. | High | 3 | No | |
-| US 02.05.01 | As a campsite owner, I want the app to pick lottery winners automatically once registration closes. | High | 8 | Yes | |
+| US 02.05.01 | As a campsite owner, I want the app to pick lottery winners automatically once registration closes. | High | 8 | No | |
 | US 02.06.01 | As a campsite owner, I want to see which dates are already booked for my campsite. | Medium | 3 | Yes | ✅ |
 | US 02.07.01 | As a campsite owner, I want to see active reservations for my campsite. | Medium | 3 | Yes | |
 | US 02.07.02 | As a campsite owner, I want to see past reservations for my campsite. | Low | 2 | No | |
