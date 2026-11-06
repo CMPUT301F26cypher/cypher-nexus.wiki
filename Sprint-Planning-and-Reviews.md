@@ -1,16 +1,16 @@
-##SPRINT 1:
+## SPRINT 1:
 ### GENERAL NOTES
 -Main Menu Linkint to all functionality
 -Set android studio project up github
 -Make Spreadsheet for product backlog to better track stories
 
-##SPRINT 2:
+## SPRINT 2:
 ### GENERAL NOTES
 -Assign User stories to each memeber
 -Restructure Storyboard
 -Create issues on Github using user stories for better clarity 
 
-##SPRINT 3:
+## SPRINT 3:
 ### GENERAL NOTES
 -Have navigation fully functional
 -Create needed screen files
