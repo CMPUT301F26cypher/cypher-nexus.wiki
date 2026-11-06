@@ -61,11 +61,16 @@
 | Holds receiver ID|
 | Holds notificaiton ID||
 
+
+### Permissions
+| Responsibilities | Collaborators |
+|---|---|
+
 ### CampsiteRepository
 | Responsibilities | Collaborators |
 |---|---|
 | Create a campsite containing image, name, location, description, rules| Campsite|
-| -ave campsite information into firebase||
+| store campsite information into firebase||
 | Edit and delete campsites||
 | Gather all campsite references||
 
@@ -94,9 +99,19 @@
 | Responsibilities | Collaborators |
 |---|---|
 | Save notification records in firebase| Notification |
-| Gather not ||
-||FirebaseFirestore|
+| Gather notifications records based off userID | FirebaseFirestore|
+| Gather all notifications||
 
 ## CONTROLLERS
+###UserController
+| Responsibilities | Collaborators |
+|---|---|
+| Identifies users by device | User |
+| Initializes default role | Role |
+| Manages current sessions and screens| UserRepository |
+| Coordinates user profile updates, inlcuding name, email, profile image, phone number | ImageRepository|
+
+
+
 
 ## VIEWS
