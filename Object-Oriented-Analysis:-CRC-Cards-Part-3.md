@@ -124,9 +124,10 @@
 ### CampsiteController
 | Responsibilities | Collaborators |
 |---|---|
-| Register new campsites| User |
-| Ensure required campsite information is provided| Role |
-| | Campsite |
+| Register new campsites| Campsite |
+| Ensure required campsite information is provided| CampsiteRepository |
+| Handle campsite updates|  |
+| Handle campsites deletion||
 
 ### Lottery Controller
 | Responsibilities | Collaborators |
@@ -149,6 +150,8 @@
 ### HomeScreen
 | Responsibilities | Collaborators |
 |---|---|
+| Displays main menu screen||
+| ||
 
 ### CampsiteListScreen
 | Responsibilities | Collaborators |
@@ -174,11 +177,14 @@
 | Responsibilities | Collaborators |
 |---|---|
 
-### QRScannerScreen
+### QRCodeScannerScreen
 | Responsibilities | Collaborators |
 |---|---|
+| Open QR code scanner| GMSBarcodeScanning|
+| Read Scanned QR code| |
+| pass QR code data to QRCodeManager||
 
-### QRCodeDisplayScreen
+### QRCodeScreen
 | Responsibilities | Collaborators |
 |---|---|
 
