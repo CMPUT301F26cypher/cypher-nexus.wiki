@@ -3,8 +3,8 @@
 ### User
 | Responsibilities | Collaborators |
 |---|---|
-| Holds user ID| UserRepository|
-| Holds name, phone, email| Role|
+| Holds user ID| Role|
+| Holds name, phone, email| |
 | Holds assigned role| |
 | Holds image uri| |
 
@@ -16,7 +16,7 @@
 ### Campsite
 | Responsibilities | Collaborators |
 |---|---|
-| Holds campsite ID| CampsiteRepository |
+| Holds campsite ID| |
 | Holds owner ID| |
 | Holds location| |
 | Holds description||
@@ -39,7 +39,7 @@
 ### Reservation
 | Responsibilities | Collaborators |
 |---|---|
-| Holds entrant ID| ReservationRepository|
+| Holds entrant ID| |
 | Holds campsite ID||
 | Holds reservation ID||
 | Holds reservation status||
@@ -48,7 +48,7 @@
 ### AvailabilitySchedule
 | Responsibilities | Collaborators |
 |---|---|
-| Holds available days| ReservationRepository|
+| Holds available days| |
 | Holds unavilable days||
 | Holds booked dates for a campsite||
 
@@ -90,13 +90,16 @@
 | Stores reservations and availibility schedule| Reservation|
 | Gathers reservations and availability schedules| AvailabilitySchedule|
 | Maintains reservations status changes| FirebaseFirestore|
+| Update Reservation records| |
+| Update campsite availability to account for new reservations| |
 
 ### LotteryRepository
 | Responsibilities | Collaborators |
 |---|---|
 | Stores lotteries and waiting lists| Lottery|
 | Gathers lotteries and waiting lists|FirebaseFirestore|
-| Gathers active lotteries asspcoated with campsites| |
+| Gathers active lotteries asspcoated with campsites|  |
+
 
 ### ImageRepository
 | Responsibilities | Collaborators |
@@ -141,7 +144,7 @@
 ### QRCodeManager
 | Responsibilities | Collaborators |
 |---|---|
-| Validate QR code content|QRCode|
+| Validate QR code content||
 | Generate QR code images||
 | Create the content for QR code| |
 | Get Campsite ID from QR code||
@@ -151,42 +154,52 @@
 |---|---|
 | Send notifications to users| NotificationRepository|
 | Check notfication preferences | User|
-| Display notifictions on device| LotteryRepository|
-| Gather received notfications| CampsiteRepository|
+| Display notifictions on device| |
+| Gather received notfications| |
 | Gather sent notifications if owner||
 | Gather all notifications for admin view||
 
 ## VIEWS
 
-### HomeScreen
+### WelcomeScreen
 | Responsibilities | Collaborators |
 |---|---|
-| Displays main menu screen||
-| ||
-
-### CampsiteListScreen
-| Responsibilities | Collaborators |
-|---|---|
-
-### CampsiteDetailsScreen
-| Responsibilities | Collaborators |
-|---|---|
+|Display main menu and navigation||
+| Allows user to navigate to campsite management||
+| Allows user to navigate to policies and test menu||
 
 ### OwnerCampsiteScreen
 | Responsibilities | Collaborators |
 |---|---|
+| Display owner's campsites| Campsite |
+| Allows owner to add campsite| |
+| Allows owner to remove campsite||
+| Select campsites to view specific details||
+
+### OwnerCampsiteDetailsScreen
+| Responsibilities | Collaborators |
+|---|---|
+| Display campsite information| Campsite|
+| Display campsite image| |
+| Display amenities and max occupancy||
+| Option to see QR code||
 
 ### LotteryScreen
 | Responsibilities | Collaborators |
 |---|---|
+| Display lottery setup| Lottery|
+| Lottery Draw| LotterRepository|
+| Owners can set end date of lottery and winners| |
+| Add users to the lottery waiting list| |
+| Run lottery and display winners||
 
-### WaitingListScreen
+### AvailabilityScreen
 | Responsibilities | Collaborators |
 |---|---|
-
-### ReservationScreen
-| Responsibilities | Collaborators |
-|---|---|
+| Display campsite availability calendar| AvailabilitySchedule|
+| Allow selection of specific dates| |
+| Mark selected dates as available or unavailable||
+| Save or discard change made| |
 
 ### QRCodeScannerScreen
 | Responsibilities | Collaborators |
@@ -198,9 +211,15 @@
 ### QRCodeScreen
 | Responsibilities | Collaborators |
 |---|---|
+| Generate QR code for campsite| QRCodeManager|
+| Display QR code and campsite name| |
 
-### UserProfileScreen
+### ProfileScreen
 | Responsibilities | Collaborators |
 |---|---|
+| Display user profile information| User |
+| Allows uers to edit profile information| |
+| Save updated profile information| |
+| Confirm profile deletion | |
 
 
