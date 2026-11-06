@@ -35,7 +35,7 @@ Research Android Notification API.
 Create Data classes so that we can start creating model/repository classes. 
 Create ImagePickerButton class to use on any screen that needs image upload
 
-###Juan:
+### Juan:
 What I said I was working on: 
 -Show functionality of the creation of the QR and of the scanner. Use a fakeRepository to implement the functionality.
 What I did: 
