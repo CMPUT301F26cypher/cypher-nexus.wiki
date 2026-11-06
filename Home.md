@@ -26,4 +26,5 @@
 - [[User Stories and Checkpoint Progress]]
 - [[Object Oriented Analysis: CRC Cards Part 3]]
 - [[Sprint Planning and Reviews]]
+- [[UML Project Part 3]]
 
