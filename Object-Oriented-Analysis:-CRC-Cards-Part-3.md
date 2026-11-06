@@ -88,7 +88,14 @@
 |---|---|
 | Upload image reference to firebase| FirebaseFirestore | 
 | Gather specific image references| UserRepository | 
-| when images are uploaded from device sort into campsite images and user profile images| CampsiteRepository| 
+| When images are uploaded from device sort into campsite images and user profile images| CampsiteRepository| 
+
+###NotificationRepository
+| Responsibilities | Collaborators |
+|---|---|
+| Save notification records in firebase| Notification |
+| Gather not ||
+||FirebaseFirestore|
 
 ## CONTROLLERS
 
