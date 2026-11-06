@@ -72,10 +72,23 @@
 ### Reservation Repository
 | Responsibilities | Collaborators |
 |---|---|
-| Stores reservations and availibility schedule| Lottery|
-| Gathers reservation and availability schedules| FirebaseFirestore|
-| Maintains reservations status changes||
+| Stores reservations and availibility schedule| Reservation|
+| Gathers reservations and availability schedules| AvailabilitySchedule|
+| Maintains reservations status changes| FirebaseFirestore|
 
+### LotteryRepository
+| Responsibilities | Collaborators |
+|---|---|
+| Stores lotteries and waiting lists| Lottery|
+| Gathers lotteries and waiting lists|FirebaseFirestore|
+| Gathers active lotteroes asspcoated with campsites| |
+
+###ImageRepository
+| Responsibilities | Collaborators |
+|---|---|
+| Upload image reference to firebase| FirebaseFirestore | 
+| Gather specific image references| UserRepository | 
+| when images are uploaded from device sort into campsite images and user profile images| CampsiteRepository| 
 
 ## CONTROLLERS
 
