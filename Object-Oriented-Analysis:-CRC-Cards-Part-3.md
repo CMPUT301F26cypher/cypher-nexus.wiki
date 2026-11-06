@@ -96,7 +96,7 @@
 |---|---|
 | Stores lotteries and waiting lists| Lottery|
 | Gathers lotteries and waiting lists|FirebaseFirestore|
-| Gathers active lotteroes asspcoated with campsites| |
+| Gathers active lotteries asspcoated with campsites| |
 
 ### ImageRepository
 | Responsibilities | Collaborators |
@@ -129,21 +129,32 @@
 | Handle campsite updates|  |
 | Handle campsites deletion||
 
-### Lottery Controller
-| Responsibilities | Collaborators |
-|---|---|
-
 ### ReservationController
 | Responsibilities | Collaborators |
 |---|---|
+| Create campsite reservations| User |
+| Confirm correct booking dates and campsite availbililty| Campsite|
+| Check guest eligibility and reservation permissions| Permissions |
+| Allow guests to decline reservation opportunity | Reservation|
+| Gather active and confirmmed reservations| ReservationRepository|
 
 ### QRCodeManager
 | Responsibilities | Collaborators |
 |---|---|
+| Validate QR code content|QRCode|
+| Generate QR code images||
+| Create the content for QR code| |
+| Get Campsite ID from QR code||
 
 ### NotificationController
 | Responsibilities | Collaborators |
 |---|---|
+| Send notifications to users| NotificationRepository|
+| Check notfication preferences | User|
+| Display notifictions on device| LotteryRepository|
+| Gather received notfications| CampsiteRepository|
+| Gather sent notifications if owner||
+| Gather all notifications for admin view||
 
 ## VIEWS
 
@@ -191,4 +202,5 @@
 ### UserProfileScreen
 | Responsibilities | Collaborators |
 |---|---|
+
 
