@@ -1,6 +1,7 @@
-Juan: 
+## Juan
 What I said I was working on: 
-	-Connect the creation of the qr and the scanner of the qr with the firebase, get rid of the fakeRepository and connect with the firebase. 
+	
+Connect the creation of the qr and the scanner of the qr with the firebase, get rid of the fakeRepository and connect with the firebase. 
 	
 What I did: 
 - US 02.01.01 - Implemented the creation of campsites and connected it with Firebase. (AddCampsiteScreen.kt, CampsiteController.kt, CampsiteRepository.kt)
@@ -13,33 +14,38 @@ What I did:
 - Also configured the Android emulator to use my computer camera instead of the virtual camera to test the QR scanner, and the scanner worked, but I still need to configurate that it works for every person.
 
 
-Elizabeth:
-[CreateAccountScreen.kt](http://createaccountscreen.kt/)
-Users can create an account as a regular user(entrant) or a campsite owner
-They need to put their name, email, phone, and password
-Password must be > 8 characters
-[Role.kt](http://role.kt/)
-An enum class that holds the types of roles (Entrant, Owner, Admin)
-[AdminCampsiteBrowseScreen.kt](http://admincampsitebrowsescreen.kt/) US 03.04.01 
-Admins can browse campsites
-It will show the campsite name, ID, location, and description
-[elizScreenTesting.kt](http://elizscreentesting.kt/)
-A personal thing i made to test my own screens.
+## Elizabeth
+CreateAccountScreen.kt
+- Users can create an account as a regular user(entrant) or a campsite owner
+- They need to put their name, email, phone, and password
+- Password must be > 8 characters
+
+Role.kt
+- An enum class that holds the types of roles (Entrant, Owner, Admin)
+
+AdminCampsiteBrowseScreen.kt US 03.04.01 
+- Admins can browse campsites
+- It will show the campsite name, ID, location, and description
+
+elizScreenTesting.kt
+- A personal thing i made to test my own screens.
 
 
-[UserRepository.kt](http://userrepository.kt/)  US 01.09.01)
-Made it so it works with firebase
-Store user info (name, email, phone, deviceI, profile image, and if they have notifications enable
-User device ID is remembered, so they can log in without an email or password after creating their account
-[OwnerWaitingListScreen.kt](http://ownerwaitinglistscreen.kt/) US 02.09.01
-Owners can view who is in the waiting list for the lottery
+UserRepository.kt  US 01.09.01
+- Made it so it works with firebase
+- Store user info (name, email, phone, deviceI, profile image, and if they have notifications enabled
+- User device ID is remembered, so they can log in without an email or password after creating their account
+
+OwnerWaitingListScreen.kt US 02.09.01
+- Owners can view who is in the waiting list for the lottery
 
 
-[ProfileScreen.kt](http://profilescreen.kt/) US 01.07.03 & US 01.08.01
-Users can edit their profile info (name, email phone)
-The edited info will be updated in firebase
-Users have the option to delete their profile,
-Their info gets deleted from the fire base as well
-[PolicyGuidelineScreen.kt](http://policyguidelinescreen.kt/) US 01.11.01
-When users create an account, they will see the policy & guidelines
-They must click “I have read and accept” before they can create their account
+ProfileScreen.kt US 01.07.03 & US 01.08.01
+- Users can edit their profile info (name, email phone)
+- The edited info will be updated in firebase
+- Users have the option to delete their profile,
+- Their info gets deleted from the fire base as well
+
+PolicyGuidelineScreen.kt US 01.11.01
+- When users create an account, they will see the policy & guidelines
+- They must click “I have read and accept” before they can create their account
