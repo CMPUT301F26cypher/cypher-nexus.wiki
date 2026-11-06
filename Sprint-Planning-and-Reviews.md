@@ -76,7 +76,7 @@ PolicyGuidelineScreen.kt US 01.11.01
 - When users create an account, they will see the policy & guidelines
 - They must click “I have read and accept” before they can create their account
 
-##Cesar
+## Cesar
 
 -US 01.01.02
 -US 01.01.03
