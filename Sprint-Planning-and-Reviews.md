@@ -22,7 +22,7 @@ Create account screen, setting up login, setting up differences between the role
 CreateAccountScreen.kt
 - Users can create an account as a regular user(entrant) or a campsite owner
 - They need to put their name, email, phone, and password
-- Password must be >= 8 characters
+- Password must be > 8 characters
 
 Role.kt
 - An enum class that holds the types of roles (Entrant, Owner, Admin)
@@ -53,3 +53,14 @@ ProfileScreen.kt US 01.07.03 & US 01.08.01
 PolicyGuidelineScreen.kt US 01.11.01
 - When users create an account, they will see the policy & guidelines
 - They must click “I have read and accept” before they can create their account
+
+##Cesar
+
+-US 01.01.02
+-US 01.01.03
+-Set up Firebase integration
+-Implemented Reservation repository and updated to match current availability schedule structure
+-Implemented Campsite controller
+-Implemented campsite list screen for search
+-Implemented campsite repository
+-progress towards unifying duplicate classes (campsite, campsite repository)
