@@ -113,7 +113,7 @@
 | Gather all notifications||
 
 ## CONTROLLERS
-###UserController
+### UserController
 | Responsibilities | Collaborators |
 |---|---|
 | Identifies users by device | User |
