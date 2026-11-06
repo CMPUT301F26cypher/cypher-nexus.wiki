@@ -6,7 +6,7 @@
 | Holds user ID| UserRepository|
 | Holds name, phone, email| Role|
 | Holds assigned role| |
-| Holds image url| |
+| Holds image uri| |
 
 ### Role
 | Responsibilities | Collaborators |
@@ -121,11 +121,68 @@
 | Manages current sessions and screens| UserRepository |
 | Coordinates user profile updates, inlcuding name, email, profile image, phone number | ImageRepository|
 
-## CampsiteController
+### CampsiteController
 | Responsibilities | Collaborators |
 |---|---|
 | Register new campsites| User |
 | Ensure required campsite information is provided| Role |
 | | Campsite |
 
+### Lottery Controller
+| Responsibilities | Collaborators |
+|---|---|
+
+### ReservationController
+| Responsibilities | Collaborators |
+|---|---|
+
+### QRCodeManager
+| Responsibilities | Collaborators |
+|---|---|
+
+### NotificationController
+| Responsibilities | Collaborators |
+|---|---|
+
 ## VIEWS
+
+### HomeScreen
+| Responsibilities | Collaborators |
+|---|---|
+
+### CampsiteListScreen
+| Responsibilities | Collaborators |
+|---|---|
+
+### CampsiteDetailsScreen
+| Responsibilities | Collaborators |
+|---|---|
+
+### OwnerCampsiteScreen
+| Responsibilities | Collaborators |
+|---|---|
+
+### LotteryScreen
+| Responsibilities | Collaborators |
+|---|---|
+
+### WaitingListScreen
+| Responsibilities | Collaborators |
+|---|---|
+
+### ReservationScreen
+| Responsibilities | Collaborators |
+|---|---|
+
+### QRScannerScreen
+| Responsibilities | Collaborators |
+|---|---|
+
+### QRCodeDisplayScreen
+| Responsibilities | Collaborators |
+|---|---|
+
+### UserProfileScreen
+| Responsibilities | Collaborators |
+|---|---|
+
