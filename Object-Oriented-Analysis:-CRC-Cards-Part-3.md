@@ -60,3 +60,23 @@
 | Holds sender ID||
 | Holds receiver ID|
 | Holds notificaiton ID||
+
+### CampsiteRepository
+| Responsibilities | Collaborators |
+|---|---|
+| Create a campsite containing image, name, location, description, rules| Campsite|
+| -ave campsite information into firebase||
+| Edit and delete campsites||
+| Gather all campsite references||
+
+### Reservation Repository
+| Responsibilities | Collaborators |
+|---|---|
+| Stores reservations and availibility schedule| Lottery|
+| Gathers reservation and availability schedules| FirebaseFirestore|
+| Maintains reservations status changes||
+
+
+## CONTROLLERS
+
+## VIEWS
