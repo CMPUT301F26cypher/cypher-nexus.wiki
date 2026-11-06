@@ -9,6 +9,12 @@
 ### Alex:
 Implemented Basic lottery functionality, owner is able to setup and run a lottery. Also setup basic main menu buttons for different future functionality.
 
+### Dom: 
+Research Image Upload API in kotlin
+Implemented photo picker api into test screen. 
+Build rough draft of ImageRepository (no integration).
+
+
 
 ## SPRINT 2:
 ### GENERAL NOTES
@@ -21,6 +27,15 @@ Implemented Basic lottery functionality, owner is able to setup and run a lotter
 ### Alex:
 Was originally planning to get firebase interaction with the lottery, but firebase was not setup yet so I instead fleshed out lottery functionality (owner can choose size of lottery) and researched how to do mapping. Found mapbox which is an sdk which will allow us to have an interactable map when the user wants the location of a campsite on a map. 
 
+Fix CRC cards
+Image Upload FireBase Integration.
+Designed functions, and outline (Pre firebase integration).
+Research Android Notification API. 
+Create Data classes so that we can start creating model/repository classes. 
+Create ImagePickerButton class to use on any screen that needs image upload
+
+
+
 ## SPRINT 3:
 ### GENERAL NOTES
 -Have navigation fully functional
@@ -29,6 +44,9 @@ Was originally planning to get firebase interaction with the lottery, but fireba
 
 ### Alex:
 Got lottery to work with firebase like adding, deleting, updating a whole lottery, updating the lists of the lottery, updating the status of a lottery, and a conversion function for lottery dates to firebase timestamps. Also added protection (a lottery cannot be drawn twice) and some error catches for lottery (start date cannot be after end date). 
+
+### Dom:
+Create NotificationRepository and Notificaiton Controller. Functions should be able to be used in other classes to display notfications. 
 
 
 ## Juan
