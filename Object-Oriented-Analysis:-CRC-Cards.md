@@ -230,13 +230,25 @@
 ### Lottery 
 | Responsibilities | Collaborators |
 |---|---|
-| Holds open status||
+| Holds status|LotteryRepository|
+| Holds number of winners||
 | Holds capacity||
+| Holds startTimestamp||
+| Holds endTimestamp||
+| Holds campsite reference||
+| Holds campsiteID||
+| Holds waiting list||
+| Holds winners of lotteries||
+
+### Reservation
+| Responsibilities | Collaborators |
+|---|---|
+| Holds status|LotteryRepository|
 
 ### Notification
 | Responsibilities | Collaborators |
 |---|---|
-| Holds timestamp||
+| Holds timestamp|Notification Repository|
 | Holds message||
 | Holds sender ID||
 | Holds receiver ID|
