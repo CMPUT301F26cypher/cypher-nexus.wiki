@@ -61,18 +61,28 @@
 | Holds receiver ID|
 | Holds notificaiton ID||
 
+### Actions
+| Responsibilities | Collaborators |
+|---|---|
+| Define available actions | Permissions|
+| Provide action constants for specific user roles||
 
 ### Permissions
 | Responsibilities | Collaborators |
 |---|---|
+| Determines what actions each role can make| Role |
+| Check to see if user role permits aciton| Action |
+| Defines actions allowed for each role||
 
 ### CampsiteRepository
 | Responsibilities | Collaborators |
 |---|---|
-| Create a campsite containing image, name, location, description, rules| Campsite|
+| Saves new campsites to firebase| Campsite|
 | store campsite information into firebase||
-| Edit and delete campsites||
-| Gather all campsite references||
+| Edit existing campsite records||
+| Delete campsites records||
+| Gather campsites by ID||
+| Gather campsites by owner||
 
 ### Reservation Repository
 | Responsibilities | Collaborators |
@@ -111,7 +121,11 @@
 | Manages current sessions and screens| UserRepository |
 | Coordinates user profile updates, inlcuding name, email, profile image, phone number | ImageRepository|
 
-
-
+## CampsiteController
+| Responsibilities | Collaborators |
+|---|---|
+| Register new campsites| User |
+| Ensure required campsite information is provided| Role |
+| | Campsite |
 
 ## VIEWS
