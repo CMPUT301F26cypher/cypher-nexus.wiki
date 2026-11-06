@@ -27,7 +27,7 @@ The checked availability and booking stories cover the single-campsite demo. [Pr
 | US 01.07.02 | As an entrant, I want confirmation of my cancellation in a notification or as a CSV download. | Medium | 3 | No | |
 | US 01.07.03 | As an entrant, I want to edit my profile name, email address, and phone number. | Medium | 5 | Yes | ✅ |
 | US 01.08.01 | As an entrant, I want to delete my own profile. | High | 5 | No | ✅ |
-| US 01.09.01 | As an entrant, I want the app to recognize me by my device so I can use it without a username or password. | High | 5 | Yes | |
+| US 01.09.01 | As an entrant, I want the app to recognize me by my device so I can use it without a username or password. | High | 5 | Yes | ✅ |
 | US 01.10.01 | As an entrant, I want to be able to turn off notifications. | Medium | 2 | Yes | ✅ |
 | US 01.11.01 | As an entrant, I want to read the app's policy and guidelines. | Low | 1 | Yes | ✅ |
 | US 01.12.01 | As an entrant, I want to scan a promotional QR code and open the matching campsite listing. | Medium | 5 | No | |
