@@ -6,7 +6,7 @@
 
 -Make Spreadsheet for product backlog to better track stories
 
-Alex:
+###Alex:
 Implemented Basic lottery functionality, owner is able to setup and run a lottery. Also setup basic main menu buttons for different future functionality.
 
 
@@ -18,7 +18,7 @@ Implemented Basic lottery functionality, owner is able to setup and run a lotter
 
 -Create issues on Github using user stories for better clarity
 
-Alex:
+###Alex:
 Was originally planning to get firebase interaction with the lottery, but firebase was not setup yet so I instead fleshed out lottery functionality (owner can choose size of lottery) and researched how to do mapping. Found mapbox which is an sdk which will allow us to have an interactable map when the user wants the location of a campsite on a map. 
 
 ## SPRINT 3:
@@ -27,8 +27,7 @@ Was originally planning to get firebase interaction with the lottery, but fireba
 
 -Create needed screen files
 
-Alex:
-Week 3:
+###Alex:
 Got lottery to work with firebase like adding, deleting, updating a whole lottery, updating the lists of the lottery, updating the status of a lottery, and a conversion function for lottery dates to firebase timestamps. Also added protection (a lottery cannot be drawn twice) and some error catches for lottery (start date cannot be after end date). 
 
 
