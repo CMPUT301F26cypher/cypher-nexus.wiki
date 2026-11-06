@@ -17,6 +17,7 @@
 ## SPRINT 3:
 ### GENERAL NOTES
 -Have navigation fully functional
+
 -Create needed screen files
 
 ## Juan
