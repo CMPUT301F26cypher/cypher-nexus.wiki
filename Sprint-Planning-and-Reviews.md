@@ -15,6 +15,9 @@ What I did:
 
 
 ## Elizabeth
+What I said I was working on:
+Create account screen, setting up login, setting up differences between the roles.
+
 CreateAccountScreen.kt
 - Users can create an account as a regular user(entrant) or a campsite owner
 - They need to put their name, email, phone, and password
