@@ -98,14 +98,14 @@
 | Gathers lotteries and waiting lists|FirebaseFirestore|
 | Gathers active lotteroes asspcoated with campsites| |
 
-###ImageRepository
+### ImageRepository
 | Responsibilities | Collaborators |
 |---|---|
 | Upload image reference to firebase| FirebaseFirestore | 
 | Gather specific image references| UserRepository | 
 | When images are uploaded from device sort into campsite images and user profile images| CampsiteRepository| 
 
-###NotificationRepository
+### NotificationRepository
 | Responsibilities | Collaborators |
 |---|---|
 | Save notification records in firebase| Notification |
