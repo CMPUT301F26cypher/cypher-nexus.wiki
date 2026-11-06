@@ -27,6 +27,7 @@ Build rough draft of ImageRepository (no integration).
 ### Alex:
 Was originally planning to get firebase interaction with the lottery, but firebase was not setup yet so I instead fleshed out lottery functionality (owner can choose size of lottery) and researched how to do mapping. Found mapbox which is an sdk which will allow us to have an interactable map when the user wants the location of a campsite on a map. 
 
+### Dom:
 Fix CRC cards
 Image Upload FireBase Integration.
 Designed functions, and outline (Pre firebase integration).
