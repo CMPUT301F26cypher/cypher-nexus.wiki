@@ -9,3 +9,10 @@ Alex:
 - 
 
 Dom:
+
+
+Elizabeth:
+- US 02.09.01 - need to fix this, it didnt get added to the navcontroller
+- US 03.04.01 - make it less ugly
+- US 01.08.02 - add this to the edit profile screen
+- US 03.11.01 - make it so admins can change their role after their acc is created
