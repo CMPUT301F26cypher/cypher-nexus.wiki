@@ -9,7 +9,10 @@ Alex:
 - 
 
 Dom:
-
+- US 01.05.01 - As an entrant, I want to receive confirmation of my campsite reservation
+- US 03.03.01 - As an admin, I want remove images.
+- US 03.06.01 - As an admin, I want to browse uploaded images so I can remove them if necessary 
+- US 03.08.01 - As an admin I want to review logs of all notifcations
 
 Elizabeth:
 - US 02.09.01 - need to fix this, it didnt get added to the navcontroller
