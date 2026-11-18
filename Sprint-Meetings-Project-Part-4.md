@@ -7,3 +7,5 @@ Alex:
 - US 01.01.06 - join an active lottery from campsite details screen
 - geolocation stuff
 - 
+
+Dom:
