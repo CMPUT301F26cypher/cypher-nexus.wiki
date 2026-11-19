@@ -24,3 +24,11 @@ Juan:
 - US 01.01.04 —  View campsite summary - As an entrant, I want to see campsite summary information including name, location, maximum occupancy, and rating.
 - US 01.01.05 — View campsite details - As an entrant, I want to see details of a campsite.
 - US 01.01.01 — Search for campsites - As an entrant, I want to search for campsites.
+
+Arpit:
+- US 02.04.03 As a campsite owner, I want to set a registration period.
+- US 02.04.04 As a campsite owner, I want to set a booking period.
+- US 02.04.06 As a campsite owner, I want to update my campsite lottery listing.
+- US 02.07.01 As a campsite owner, I want to view a list of active reservations.
+- US 02.07.03 As a campsite owner, I want to view a list of cancelled reservations.
+- US 02.08.01 As a campsite owner, I want to reject a reservation.
