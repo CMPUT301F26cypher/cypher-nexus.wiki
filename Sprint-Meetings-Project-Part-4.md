@@ -1,4 +1,4 @@
-Week 1:
+Sprint 1 (Nov.17 - Nov.24):
 
 Alex:
 - US 02.04.01 - list campsite in lottery for certain period
