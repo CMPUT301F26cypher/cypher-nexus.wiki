@@ -1,4 +1,4 @@
-Sprint 1 (Nov.17 - Nov.24):
+Sprint 1 (Nov.18 - Nov.24):
 
 Alex:
 - US 02.04.01 - list campsite in lottery for certain period
@@ -38,3 +38,8 @@ Arpit:
 
 
 Sprint 2 (Nov.24 - Nov.30):
+Dom:
+- Add inbox feature 
+- Finish Admin Profile Review and Removal
+- Implement Inbox feature (Messaging)
+- 
