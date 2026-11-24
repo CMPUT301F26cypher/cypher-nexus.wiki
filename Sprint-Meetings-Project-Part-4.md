@@ -34,3 +34,7 @@ Arpit:
 - US 02.07.01 As a campsite owner, I want to view a list of active reservations.
 - US 02.07.03 As a campsite owner, I want to view a list of cancelled reservations.
 - US 02.08.01 As a campsite owner, I want to reject a reservation.
+
+
+
+Sprint 2 (Nov.24 - Nov.30):
