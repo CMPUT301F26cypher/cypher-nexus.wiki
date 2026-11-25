@@ -43,3 +43,10 @@ Dom:
 - Finish Admin Profile Review and Removal
 - Implement Inbox feature (Messaging)
 - 
+
+
+
+Elizabeth:
+- US 03.01.01: Admins can remove registered campsites
+- US 03.10.01, US 03.09.01, US 03.07.01: Admins can remove campsite reviews, ratigns, and owners, that violate the appy policy
+ 
