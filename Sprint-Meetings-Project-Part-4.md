@@ -39,6 +39,9 @@ Arpit:
 
 Sprint 2 (Nov.24 - Nov.30):
 
+General things:
+- Register Campsite needs a rules section
+
 Alex:
 - things like OPEN and FULL are properly set for Lotteries (i.e when registration period starts status should go from CLOSED to OPEN)
 
