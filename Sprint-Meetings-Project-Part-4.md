@@ -38,6 +38,7 @@ Arpit:
 
 
 Sprint 2 (Nov.24 - Nov.30):
+
 Alex:
 - things like OPEN and FULL are properly set for Lotteries (i.e when registration period starts status should go from CLOSED to OPEN)
 
