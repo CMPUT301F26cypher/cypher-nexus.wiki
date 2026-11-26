@@ -46,6 +46,7 @@ General things:
 Alex:
 - things like OPEN and FULL are properly set for Lotteries (i.e when registration period starts status should go from CLOSED to OPEN)
 - fix the way Lotteries are sorted in My lotteries screen (to follow the way it is on figma)
+- change Join Lottery text to be affect by CLOSED and OPEN status
 
 Dom:
 - Add inbox feature 
