@@ -43,6 +43,8 @@ General things:
 - Register Campsite needs a rules section
 - Sign out button
 - Browse Campsites Details button being at weird orientation?
+- Owner campsite screen needs, delete, update, and booking
+- Owner lotteries screen needs update, delete, and participants
 
 Alex:
 - things like OPEN and FULL are properly set for Lotteries (i.e when registration period starts status should go from CLOSED to OPEN)
