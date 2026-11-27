@@ -45,6 +45,7 @@ General things:
 - Browse Campsites Details button being at weird orientation?
 - Owner campsite screen needs, delete, update, and booking
 - Owner lotteries screen needs update, delete, and participants
+- send notifications to entrant when joining waiting list? Has this been done yet
 
 Alex:
 - things like OPEN and FULL are properly set for Lotteries (i.e when registration period starts status should go from CLOSED to OPEN)
