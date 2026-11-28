@@ -45,7 +45,6 @@ General things:
 - Browse Campsites Details button being at weird orientation?
 - Owner campsite screen needs booking
 - Owner lotteries screen needs update
-- send notifications to entrant when joining waiting list? Has this been done yet
 - should Admins be able to remove other Admins?
 
 Alex:
