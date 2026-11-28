@@ -49,8 +49,8 @@ General things:
 Alex:
 - fix the way My Campsites (to follow the way it is on figma)
 - are there other ramifications from the delete lottery that need to be accounted for?
-- stop completed lotteries from still showing up under My Lotteries, also need to make sure the an owner can make a new lottery for a campsite thats already had a completed one before
--would be nice to make the ui for pick a campsite match the My Lotteries
+- need to make sure the an owner can make a new lottery for a campsite thats already had a completed one before
+- would be nice to make the ui for pick a campsite match the My Lotteries
 
 Dom:
 - Add inbox feature 
