@@ -53,6 +53,7 @@ Alex:
 - change Join Lottery text to be affect by CLOSED and OPEN status
 - are there other ramifications from the delete lottery that need to be accounted for?
 - stop completed lotteries from still showing up under My Lotteries, also need to make sure the an owner can make a new lottery for a campsite thats already had a completed one before
+-would be nice to make the ui for pick a campsite match the My Lotteries
 
 Dom:
 - Add inbox feature 
