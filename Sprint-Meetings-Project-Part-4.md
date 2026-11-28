@@ -45,7 +45,6 @@ General things:
 - Owner campsite screen needs booking
 - Owner lotteries screen needs update
 - should Admins be able to remove other Admins?
-- Leave joined Lotteries
 - QR Scan page has nothing
 - Profile page has nothing
 
