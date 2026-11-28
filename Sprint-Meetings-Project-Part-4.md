@@ -45,6 +45,7 @@ General things:
 - Owner campsite screen needs booking
 - Owner lotteries screen needs update
 - should Admins be able to remove other Admins?
+- Leave joined Lotteries
 
 Alex:
 - fix the way My Campsites (to follow the way it is on figma)
