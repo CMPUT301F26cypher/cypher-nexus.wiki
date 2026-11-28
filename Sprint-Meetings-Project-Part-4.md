@@ -43,8 +43,8 @@ General things:
 - Register Campsite needs a rules section
 - Sign out button
 - Browse Campsites Details button being at weird orientation?
-- Owner campsite screen needs, delete, update, and booking
-- Owner lotteries screen needs update, delete, and participants
+- Owner campsite screen needs booking
+- Owner lotteries screen needs update
 - send notifications to entrant when joining waiting list? Has this been done yet
 - should Admins be able to remove other Admins?
 
