@@ -46,6 +46,8 @@ General things:
 - Owner lotteries screen needs update
 - should Admins be able to remove other Admins?
 - Leave joined Lotteries
+- QR Scan page has nothing
+- Profile page has nothing
 
 Alex:
 - fix the way My Campsites (to follow the way it is on figma)
