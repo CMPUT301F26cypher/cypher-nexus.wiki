@@ -58,11 +58,13 @@ Dom:
 - Add inbox feature 
 - Finish Admin Profile Review and Removal
 - Implement Inbox feature (Messaging)
--US 03.12.01 As an admin, I want to review logs of all messages from campsite owners to entrants who reserved their campsite. *IN PROGRESS - Tag all   owner messages sent *IN PROGRESS
--US 01.05.02 As an entrant, I want to receive reservation by notification or downloadable CSV. * IN PROGRESS -use Write() method to create csv
--US 01.07.02 As an entrant, I want to receive confirmation of my campsite cancellation by notification or downloadable CSV. *IN PROGRESS -use Write() method to create csv
--US 01.14.01 As an entrant, I want to message the campsite owner for a reservation that I have. *IN PROGRESS -SendMessageScreen
--US 02.12.01 As a campsite owner, I want to message a user who is reserving my campsite. *IN PROGRESS -SendMessageScreen *For this one I could tag messages sent by Owner if user.Role, then only messages with that tag are sent 
+
+- US 03.12.01 As an admin, I want to review logs of all messages from campsite owners to entrants who reserved their campsite. *IN PROGRESS, Tag all   owner messages sent *IN PROGRESS
+
+- US 01.05.02 As an entrant, I want to receive reservation by notification or downloadable CSV. * IN PROGRESS -use Write() method to create csv
+- US 01.07.02 As an entrant, I want to receive confirmation of my campsite cancellation by notification or downloadable CSV. *IN PROGRESS -use Write() method to create csv
+- US 01.14.01 As an entrant, I want to message the campsite owner for a reservation that I have. *IN PROGRESS -SendMessageScreen
+- US 02.12.01 As a campsite owner, I want to message a user who is reserving my campsite. *IN PROGRESS -SendMessageScreen *For this one I could tag messages sent by Owner if user.Role, then only messages with that tag are sent 
 
 
 Elizabeth:
