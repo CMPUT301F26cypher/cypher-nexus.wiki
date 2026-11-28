@@ -51,15 +51,18 @@ General things:
 Alex:
 - fix the way Lotteries are sorted in My lotteries screen (to follow the way it is on figma), same thing for My Campsites
 - are there other ramifications from the delete lottery that need to be accounted for?
-- stop completed lotteries from still showing up under My Lotteries, also need to make sure the an owner can make a new lottery for a campsite thats already had a completed one before (so when retrieving a lottery via a campsite id need to make sure its not one thats already been completed)
+- stop completed lotteries from still showing up under My Lotteries, also need to make sure the an owner can make a new lottery for a campsite thats already had a completed one before
 -would be nice to make the ui for pick a campsite match the My Lotteries
 
 Dom:
 - Add inbox feature 
 - Finish Admin Profile Review and Removal
 - Implement Inbox feature (Messaging)
-- US 03.12.01 As an admin, I want to review logs of all messages from campsite owners to entrants who reserved their campsite.
-- 
+-US 03.12.01 As an admin, I want to review logs of all messages from campsite owners to entrants who reserved their campsite. *IN PROGRESS - Tag all   owner messages sent *IN PROGRESS
+-US 01.05.02 As an entrant, I want to receive reservation by notification or downloadable CSV. * IN PROGRESS -use Write() method to create csv
+-US 01.07.02 As an entrant, I want to receive confirmation of my campsite cancellation by notification or downloadable CSV. *IN PROGRESS -use Write() method to create csv
+-US 01.14.01 As an entrant, I want to message the campsite owner for a reservation that I have. *IN PROGRESS -SendMessageScreen
+-US 02.12.01 As a campsite owner, I want to message a user who is reserving my campsite. *IN PROGRESS -SendMessageScreen *For this one I could tag messages sent by Owner if user.Role, then only messages with that tag are sent 
 
 
 Elizabeth:
