@@ -47,6 +47,7 @@ General things:
 - should Admins be able to remove other Admins?
 - QR Scan page has nothing
 - Profile page has nothing
+- would be good to show on campsite details for a lottery what days are available for registration
 
 Alex:
 - fix the way My Campsites (to follow the way it is on figma)
