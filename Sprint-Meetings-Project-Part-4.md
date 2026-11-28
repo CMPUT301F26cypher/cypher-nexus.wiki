@@ -53,6 +53,7 @@ Alex:
 - are there other ramifications from the delete lottery that need to be accounted for?
 - need to make sure the an owner can make a new lottery for a campsite thats already had a completed one before
 - would be nice to make the ui for pick a campsite match the My Lotteries
+- redraw screen when join lottery is pressed so it can update
 
 Dom:
 - Add inbox feature 
