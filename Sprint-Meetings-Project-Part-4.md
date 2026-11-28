@@ -40,7 +40,6 @@ Arpit:
 Sprint 2 (Nov.24 - Nov.30):
 
 General things:
-- Register Campsite needs a rules section
 - Sign out button
 - Browse Campsites Details button being at weird orientation?
 - Owner campsite screen needs booking
