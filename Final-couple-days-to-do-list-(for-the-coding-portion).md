@@ -21,7 +21,7 @@ Entrant:
 - Change the colours on some of the booking screens to match the rest of the ui (Alex will do this)
 - Does Reservations work for Entrants?
 - Being able to see the dates that you have for your reservation would be good, even just having a list of dates in the card would be good
-- QR scan is currently not linked up to the functioning QR in the old main menu under 
+- ~~QR scan is currently not linked up to the functioning QR in the old main menu under~~
 - Profile currently displays nothing(cesar will do this)
 - ~~Inbox does nothing~~(Dom is working on this) 
 
