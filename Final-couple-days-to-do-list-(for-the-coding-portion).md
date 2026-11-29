@@ -31,7 +31,7 @@ Owner:
 - Update Lottery does nothing
 - The "Add temp reservations" button will need to be removed before we submit
 - ~~Inbox does nothing~~(Dom is working on this) 
-- you can make a lottery for a campsite that still has an active booking period
+- ~~you can make a lottery for a campsite that still has an active booking period~~ (Alex has done this)
 
 
 Admin:
