@@ -14,8 +14,7 @@ Dom:
 - US 03.06.01 - As an admin, I want to browse uploaded images so I can remove them if necessary 
 - US 03.08.01 - As an admin I want to review logs of all notifcations
 - Fix Campsite Image Upload (optional image upload on creation and can change or remove picture upon editing campsite)
--
-- 
+
 
 Elizabeth:
 - US 02.09.01 - need to fix this, it didnt get added to the navcontroller
