@@ -17,7 +17,8 @@ Entrant:
 - On browse campsites the details button for campsites have different positions
 - View map is missing from Campsite Details (Alex will do this)
 - A way to see the details of the Lottery are needed, Booking Period, Registration Period, the Dates the lottery is for
-- Booking as a whole (Alex will do this)
+- ~~Booking as a whole~~
+- Change the colours on some of the booking screens to match the rest of the ui
 - Does Reservations work for Entrants?
 - Being able to see the dates that you have for your reservation would be good, even just having a list of dates in the card would be good
 - QR scan is currently not linked up to the functioning QR in the old main menu under 
@@ -25,12 +26,12 @@ Entrant:
 - Inbox does nothing
 
 Owner:
-- ~~Booking does nothing, this needs to wait for Booking on the Entrant side to be finished~~ (Alex has done this, still needs to be pushed)
+- ~~Booking does nothing, this needs to wait for Booking on the Entrant side to be finished~~ (Alex has done this)
 - Save Image button isn't centred
 - Update Lottery does nothing
 - The "Add temp reservations" button will need to be removed before we submit
 - Inbox does nothing
-- you can make a lottery for a campsite that is still in its booking period
+- you can make a lottery for a campsite that still has an active booking period
 
 
 Admin:
