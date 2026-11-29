@@ -42,8 +42,6 @@ Sprint 2 (Nov.24 - Nov.30):
 General things:
 - Sign out button
 - Browse Campsites Details button being at weird orientation?
-- Owner campsite screen needs booking
-- Owner lotteries screen needs update
 - should Admins be able to remove other Admins?
 - QR Scan page has nothing
 - Profile page has nothing
@@ -55,6 +53,8 @@ Alex:
 - need to make sure the an owner can make a new lottery for a campsite thats already had a completed one before
 - would be nice to make the ui for pick a campsite match the My Lotteries
 - redraw screen when join lottery is pressed so it can update
+- Owner lotteries screen needs update
+- Owner campsite screen needs booking
 
 Dom:
 - Add inbox feature 
