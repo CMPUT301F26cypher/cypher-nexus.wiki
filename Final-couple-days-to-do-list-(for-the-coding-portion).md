@@ -14,9 +14,9 @@ General:
 - ~~Owner and Entrant need a sign out button, should look similar to the inbox button~~ (Cesar did this)
 
 Entrant:
-- On browse campsites the details button for campsites have different positions (Cesar is working on this)
+- ~~On browse campsites the details button for campsites have different positions~~ (Cesar did this)
 - View map is missing from Campsite Details (Alex will do this)
-- A way to see the details of the Lottery are needed, Booking Period, Registration Period, the Dates the lottery is for (Cesar will do this)
+- A way to see the details of the Lottery are needed, Booking Period, Registration Period, the Dates the lottery is for (Cesar is working on this)
 - ~~Booking as a whole~~
 - Change the colours on some of the booking screens to match the rest of the ui (Alex will do this)
 - Does Reservations work for Entrants?
