@@ -29,6 +29,7 @@ Owner:
 - ~~Booking does nothing, this needs to wait for Booking on the Entrant side to be finished~~ (Alex has done this)
 - Save Image button isn't centred
 - Update Lottery does nothing
+- When cancelling from the Calendar part of Update Lottery screen briefly shows OwnerAddLotteryScreen
 - The "Add temp reservations" button will need to be removed before we submit
 - ~~Inbox does nothing~~(Dom is working on this) 
 - ~~you can make a lottery for a campsite that still has an active booking period~~ (Alex has done this)
