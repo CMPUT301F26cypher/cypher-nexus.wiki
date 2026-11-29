@@ -9,6 +9,8 @@ If you see something I missed or forgot to put here, please add it to the list
 
 
 General:
+- Making the first screen you see when you log in the sign in menu
+- Change the colour of the buttons on the sign in screen to fit the rest of the app
 - Owner and Entrant need a sign out button, should look similar to the inbox button
 
 Entrant:
