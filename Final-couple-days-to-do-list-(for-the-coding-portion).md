@@ -28,7 +28,7 @@ Entrant:
 Owner:
 - ~~Booking does nothing, this needs to wait for Booking on the Entrant side to be finished~~ (Alex has done this)
 - Save Image button isn't centred
-- Update Lottery does nothing
+- ~~Update Lottery does nothing~~ (Alex has done this)
 - When cancelling from the Calendar part of Update Lottery screen briefly shows OwnerAddLotteryScreen
 - The "Add temp reservations" button will need to be removed before we submit
 - ~~Inbox does nothing~~(Dom is working on this) 
