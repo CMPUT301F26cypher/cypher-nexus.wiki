@@ -9,9 +9,9 @@ If you see something I missed or forgot to put here, please add it to the list
 
 
 General:
-- Making the first screen you see when you log in the sign in menu (cesar working on this)
-- Change the colour of the buttons on the sign in screen to fit the rest of the app(cesar will do this)
-- Owner and Entrant need a sign out button, should look similar to the inbox button(cesar will do this)
+- ~~Making the first screen you see when you log in the sign in menu~~ (Cesar did this)
+- Change the colour of the buttons on the sign in screen to fit the rest of the app(Cesar is working on this)
+- Owner and Entrant need a sign out button, should look similar to the inbox button(Cesar will do this)
 
 Entrant:
 - On browse campsites the details button for campsites have different positions
