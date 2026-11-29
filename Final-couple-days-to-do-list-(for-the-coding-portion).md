@@ -15,7 +15,7 @@ General:
 
 Entrant:
 - ~~On browse campsites the details button for campsites have different positions~~ (Cesar did this)
-- View map is missing from Campsite Details (Alex will do this)
+- ~~View map is missing from Campsite Details~~ (Alex has done this, only thing left would maybe be to make it prettier?)
 - A way to see the details of the Lottery are needed, Booking Period, Registration Period, the Dates the lottery is for (Cesar is working on this)
 - ~~Booking as a whole~~
 - Change the colours on some of the booking screens to match the rest of the ui (Alex will do this)
