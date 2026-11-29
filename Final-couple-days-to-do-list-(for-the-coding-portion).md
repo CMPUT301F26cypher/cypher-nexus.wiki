@@ -25,7 +25,7 @@ Entrant:
 - Inbox does nothing
 
 Owner:
-- Booking does nothing, this needs to wait for Booking on the Entrant side to be finished
+- ~~Booking does nothing, this needs to wait for Booking on the Entrant side to be finished~~ (Alex has done this, still needs to be pushed)
 - Save Image button isn't centred
 - Update Lottery does nothing
 - The "Add temp reservations" button will need to be removed before we submit
