@@ -11,12 +11,12 @@ If you see something I missed or forgot to put here, please add it to the list
 General:
 - ~~Making the first screen you see when you log in the sign in menu~~ (Cesar did this)
 - ~~Change the colour of the buttons on the sign in screen to fit the rest of the app~~ (Cesar did this)
-- Owner and Entrant need a sign out button, should look similar to the inbox button (Cesar is working on this)
+- ~~Owner and Entrant need a sign out button, should look similar to the inbox button~~ (Cesar did this)
 
 Entrant:
-- On browse campsites the details button for campsites have different positions (Cesar will do this)
+- On browse campsites the details button for campsites have different positions (Cesar is working on this)
 - View map is missing from Campsite Details (Alex will do this)
-- A way to see the details of the Lottery are needed, Booking Period, Registration Period, the Dates the lottery is for
+- A way to see the details of the Lottery are needed, Booking Period, Registration Period, the Dates the lottery is for (Cesar will do this)
 - ~~Booking as a whole~~
 - Change the colours on some of the booking screens to match the rest of the ui (Alex will do this)
 - Does Reservations work for Entrants?
@@ -27,7 +27,7 @@ Entrant:
 
 Owner:
 - ~~Booking does nothing, this needs to wait for Booking on the Entrant side to be finished~~ (Alex has done this)
-- Save Image button isn't centred
+- Save Image button isn't centred (Cesar will do this)
 - ~~Update Lottery does nothing~~ (Alex has done this)
 - When cancelling from the Calendar part of Update Lottery screen briefly shows OwnerAddLotteryScreen
 - The "Add temp reservations" button will need to be removed before we submit
@@ -36,7 +36,7 @@ Owner:
 
 
 Admin:
-- Entrant View and Owner View buttons are needed
+- Entrant View and Owner View buttons are needed (Cesar will do this)
 - It would be nice to get a "View Details" button onto the Browse Campsites feature to allow Admin's to actually see the details of the campsites, this would require a check or something like that to make sure that Admins can't join lotteries. If we want to remove this we'll just have to make sure to update the figma accordingly~~ (Elizabeth is working on this)
 - ~~Review Messages has nothing~~ (Dom is working on this) 
 - ~~Inbox does nothing~~ (Dom is working on this)
