@@ -60,7 +60,7 @@ Dom:
 - Add inbox feature 
 - Finish Admin Profile Review and Removal
 - Implement Inbox feature (Messaging)
-- US 03.12.01 As an admin, I want to review logs of all messages from campsite owners to entrants who reserved their campsite. *IN PROGRESS, Tag all   owner messages sent
+- US 03.12.01 As an admin, I want to review logs of all messages from campsite owners to entrants who reserved their campsite.
 - US 01.05.02 As an entrant, I want to receive reservation by notification or downloadable CSV. 
 - US 01.07.02 As an entrant, I want to receive confirmation of my campsite cancellation by notification or downloadable CSV. method to create csv
 - US 01.14.01 As an entrant, I want to message the campsite owner for a reservation that I have. 
