@@ -19,6 +19,7 @@ Entrant:
 - A way to see the details of the Lottery are needed, Booking Period, Registration Period, the Dates the lottery is for
 - Booking as a whole (Alex will do this)
 - Does Reservations work for Entrants?
+- Being able to see the dates that you have for your reservation would be good, even just having a list of dates in the card would be good
 - QR scan is currently not linked up to the functioning QR in the old main menu under 
 - Profile currently displays nothing
 - Inbox does nothing
