@@ -1,6 +1,13 @@
 As an example if you complete one of these strikethrough the text like this:
 ~~strikethrough text~~
 
+Please indicate if you are gonna work on one of these/are currently working on one:
+A task of some kind (Alex will do this)
+A different task (Alex is working on this)
+
+If you see something I missed or forgot to put here, please add it to the list
+
+
 General:
 - Owner and Entrant need a sign out button, should look similar to the inbox button
 
