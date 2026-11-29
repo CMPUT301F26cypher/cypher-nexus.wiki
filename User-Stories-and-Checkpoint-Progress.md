@@ -6,11 +6,11 @@ The checked availability and booking stories cover the single-campsite demo. [Pr
 
 | Story ID | User Story | Risk | Story Points | Halfway | Completed |
 | --- | --- | --- | ---: | :---: | :---: |
-| US 01.01.01 | As an entrant, I want to search for a campsite. | Medium | 3 | Yes | |
+| US 01.01.01 | As an entrant, I want to search for a campsite. | Medium | 3 | Yes | ✅ |
 | US 01.01.02 | As an entrant, I want to filter campsites by location, stay dates, and group size. | Medium | 5 | Yes | ✅ |
 | US 01.01.03 | As an entrant, I want to see the campsites that match my filters. | Low | 2 | Yes | |
-| US 01.01.04 | As an entrant, I want each listing summary to show the campsite name, location, guest limit, and rating. | Low | 2 | Yes | |
-| US 01.01.05 | As an entrant, I want to open a listing and see the full campsite details. | Medium | 5 | Yes | |
+| US 01.01.04 | As an entrant, I want each listing summary to show the campsite name, location, guest limit, and rating. | Low | 2 | Yes | ✅|
+| US 01.01.05 | As an entrant, I want to open a listing and see the full campsite details. | Medium | 5 | Yes | ✅ |
 | US 01.01.06 | As an entrant, I want to enter an open lottery from the campsite details page. | Low | 1 | Yes | |
 | US 01.02.01 | As an entrant, I want to join a campsite lottery's waiting list. | High | 5 | Yes | |
 | US 01.02.02 | As an entrant, I want to leave a lottery waiting list. | Medium | 3 | Yes | |
@@ -30,19 +30,19 @@ The checked availability and booking stories cover the single-campsite demo. [Pr
 | US 01.09.01 | As an entrant, I want the app to recognize me by my device so I can use it without a username or password. | High | 5 | Yes | ✅ |
 | US 01.10.01 | As an entrant, I want to be able to turn off notifications. | Medium | 2 | Yes | ✅ |
 | US 01.11.01 | As an entrant, I want to read the app's policy and guidelines. | Low | 1 | Yes | ✅ |
-| US 01.12.01 | As an entrant, I want to scan a promotional QR code and open the matching campsite listing. | Medium | 5 | No | |
-| US 01.13.01 | As an entrant, I want to rate a campsite. | Medium | 3 | No | |
+| US 01.12.01 | As an entrant, I want to scan a promotional QR code and open the matching campsite listing. | Medium | 5 | No | ✅|
+| US 01.13.01 | As an entrant, I want to rate a campsite. | Medium | 3 | No | ✅ |
 
 ## Campsite Owner
 
 | Story ID | User Story | Risk | Story Points | Halfway | Completed |
 | --- | --- | --- | ---: | :---: | :---: |
-| US 02.01.01 | As a campsite owner, I want to register a campsite in the app. | Medium | 3 | Yes | |
-| US 02.01.02 | As a campsite owner, I want to enter the site's name, location, description and amenities, guest limit, map location, tags, and an optional photo. | High | 8 | Yes | |
-| US 02.01.03 | As a campsite owner, I want to edit my campsite listing. | Medium | 3 | No | |
-| US 02.01.04 | As a campsite owner, I want to open my listing and review its details. | Low | 2 | Yes | |
-| US 02.02.01 | As a campsite owner, I want the app to generate a unique QR code that opens my campsite listing. | Medium | 3 | No | |
-| US 02.03.01 | As a campsite owner, I want to see all the campsites I own in one list. | Low | 2 | Yes | |
+| US 02.01.01 | As a campsite owner, I want to register a campsite in the app. | Medium | 3 | Yes | ✅ |
+| US 02.01.02 | As a campsite owner, I want to enter the site's name, location, description and amenities, guest limit, map location, tags, and an optional photo. | High | 8 | Yes | ✅ |
+| US 02.01.03 | As a campsite owner, I want to edit my campsite listing. | Medium | 3 | No | ✅ |
+| US 02.01.04 | As a campsite owner, I want to open my listing and review its details. | Low | 2 | Yes | ✅ |
+| US 02.02.01 | As a campsite owner, I want the app to generate a unique QR code that opens my campsite listing. | Medium | 3 | No | ✅ |
+| US 02.03.01 | As a campsite owner, I want to see all the campsites I own in one list. | Low | 2 | Yes | ✅ |
 | US 02.04.01 | As a campsite owner, I want to put one campsite into a lottery for a set period. | Medium | 5 | No | |
 | US 02.04.02 | As a campsite owner, I want to include several of my campsites in one lottery for a set period. | High | 5 | No | |
 | US 02.04.03 | As a campsite owner, I want to choose when entrants can register for my lottery. | Medium | 3 | Yes | |
