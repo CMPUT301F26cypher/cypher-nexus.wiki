@@ -1,0 +1,29 @@
+As an example if you complete one of these strikethrough the text like this:
+~~strikethrough text~~
+
+General:
+- Owner and Entrant need a sign out button, should look similar to the inbox button
+
+Entrant:
+- On browse campsites the details button for campsites have different positions
+- View map is missing from Campsite Details (Alex will do this)
+- A way to see the details of the Lottery are needed, Booking Period, Registration Period, the Dates the lottery is for
+- Booking as a whole (Alex will do this)
+- Does Reservations work for Entrants?
+- QR scan is currently not linked up to the functioning QR in the old main menu under 
+- Profile currently displays nothing
+- Inbox does nothing
+
+Owner:
+- Booking does nothing, this needs to wait for Booking on the Entrant side to be finished
+- Save Image button isn't centred
+- Update Lottery does nothing
+- The "Add temp reservations" button will need to be removed before we submit
+- Inbox does nothing
+
+
+Admin:
+- Entrant View and Owner View buttons are needed
+- It would be nice to get a "View Details" button onto the Browse Campsites feature to allow Admin's to actually see the details of the campsites, this would require a check or something like that to make sure that Admins can't join lotteries. If we want to remove this we'll just have to make sure to update the figma accordingly
+- Review Messages has nothing
+- Inbox does nothing
