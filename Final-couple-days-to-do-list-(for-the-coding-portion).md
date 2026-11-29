@@ -9,9 +9,9 @@ If you see something I missed or forgot to put here, please add it to the list
 
 
 General:
-- Making the first screen you see when you log in the sign in menu
-- Change the colour of the buttons on the sign in screen to fit the rest of the app
-- Owner and Entrant need a sign out button, should look similar to the inbox button
+- Making the first screen you see when you log in the sign in menu (cesar working on this)
+- Change the colour of the buttons on the sign in screen to fit the rest of the app(cesar will do this)
+- Owner and Entrant need a sign out button, should look similar to the inbox button(cesar will do this)
 
 Entrant:
 - On browse campsites the details button for campsites have different positions
@@ -21,7 +21,7 @@ Entrant:
 - Does Reservations work for Entrants?
 - Being able to see the dates that you have for your reservation would be good, even just having a list of dates in the card would be good
 - QR scan is currently not linked up to the functioning QR in the old main menu under 
-- Profile currently displays nothing
+- Profile currently displays nothing(cesar will do this)
 - Inbox does nothing
 
 Owner:
