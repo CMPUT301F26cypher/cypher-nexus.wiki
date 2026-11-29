@@ -23,19 +23,19 @@ Entrant:
 - Being able to see the dates that you have for your reservation would be good, even just having a list of dates in the card would be good
 - QR scan is currently not linked up to the functioning QR in the old main menu under 
 - Profile currently displays nothing(cesar will do this)
-- Inbox does nothing
+- ~~Inbox does nothing~~(Dom is working on this) 
 
 Owner:
 - ~~Booking does nothing, this needs to wait for Booking on the Entrant side to be finished~~ (Alex has done this)
 - Save Image button isn't centred
 - Update Lottery does nothing
 - The "Add temp reservations" button will need to be removed before we submit
-- Inbox does nothing
+- ~~Inbox does nothing~~(Dom is working on this) 
 - you can make a lottery for a campsite that still has an active booking period
 
 
 Admin:
 - Entrant View and Owner View buttons are needed
-- It would be nice to get a "View Details" button onto the Browse Campsites feature to allow Admin's to actually see the details of the campsites, this would require a check or something like that to make sure that Admins can't join lotteries. If we want to remove this we'll just have to make sure to update the figma accordingly
-- Review Messages has nothing
-- Inbox does nothing
+- It would be nice to get a "View Details" button onto the Browse Campsites feature to allow Admin's to actually see the details of the campsites, this would require a check or something like that to make sure that Admins can't join lotteries. If we want to remove this we'll just have to make sure to update the figma accordingly 
+- ~~Review Messages has nothing~~ (Dom is working on this) 
+- ~~Inbox does nothing~~ (Dom is working on this)
