@@ -31,5 +31,5 @@
 
 ### Project Part 4 Deliverables
 
-[[Sprint Meetings Project Part 4]]
-[[Final couple days to do list (for the coding portion)]]
+- [[Sprint Meetings Project Part 4]]
+- [[Final couple days to do list (for the coding portion)]]
