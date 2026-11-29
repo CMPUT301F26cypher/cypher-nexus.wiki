@@ -10,11 +10,11 @@ If you see something I missed or forgot to put here, please add it to the list
 
 General:
 - ~~Making the first screen you see when you log in the sign in menu~~ (Cesar did this)
-- Change the colour of the buttons on the sign in screen to fit the rest of the app(Cesar is working on this)
-- Owner and Entrant need a sign out button, should look similar to the inbox button(Cesar will do this)
+- ~~Change the colour of the buttons on the sign in screen to fit the rest of the app~~ (Cesar did this)
+- Owner and Entrant need a sign out button, should look similar to the inbox button (Cesar is working on this)
 
 Entrant:
-- On browse campsites the details button for campsites have different positions
+- On browse campsites the details button for campsites have different positions (Cesar will do this)
 - View map is missing from Campsite Details (Alex will do this)
 - A way to see the details of the Lottery are needed, Booking Period, Registration Period, the Dates the lottery is for
 - ~~Booking as a whole~~
