@@ -84,4 +84,15 @@ Elizabeth:
 * Removed the old May 2027 demo screens (AvailabilityScreen, EntrantBookingScreen, ReservationController)
 * Fixed Update Lottery: Cancel on the calendar no longer flashes the Add Lottery screen
 * Removed the TEMP "Add test reservations" button before submission
- 
+
+Cesar:
+-US 02.10.02: Owner can see all notifications they have sent
+-US 01.04.02: If multiple campsite lotteries are won, entrant can choose which to reserve
+-Fixed profile page
+-Implemented sign out button for all roles
+-Made login first screen and unified colour scheme with the rest of the app
+-Fixed browse campsites' details button's position
+-Made lottery details visible for entrant
+-Made reservation dates visible for entrant
+-Fixed save image button position and colour for owner
+-Implemented entrant view and owner view for admin accounts 
