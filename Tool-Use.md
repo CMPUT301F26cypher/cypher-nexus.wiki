@@ -4,7 +4,8 @@
 ### NotificationController.kt
 
 Reference:
-     Android Developer, "NotificationManager"
+     
+Android Developer, "NotificationManager"
       https://developer.android.com/reference/kotlin/android/app/NotificationManager
       - Used as a reference for understanding how to create notification channels
       and display notifications on device
