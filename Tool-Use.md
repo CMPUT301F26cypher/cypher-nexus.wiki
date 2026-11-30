@@ -3,7 +3,7 @@
 
 ### NotificationController.kt
 
-Reference:
+References:
      
 Android Developer, "NotificationManager"
       https://developer.android.com/reference/kotlin/android/app/NotificationManager
