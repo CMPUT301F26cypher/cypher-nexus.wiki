@@ -12,7 +12,7 @@ General:
 - ~~Making the first screen you see when you log in the sign in menu~~ (Cesar did this)
 - ~~Change the colour of the buttons on the sign in screen to fit the rest of the app~~ (Cesar did this)
 - ~~Owner and Entrant need a sign out button, should look similar to the inbox button~~ (Cesar did this)
-- Campsites need prices
+- ~~Campsites need prices~~ (Alex did this)
 - ~~At some point during the most recent pr's the ability to create an account seems to have disappeared? Like clicking the final Create Account doesn't seem to do anything, maybe this was just an issue on Alex's end though~~ (Seems to have fixed itself or maybe Alex was just going crazy)
 
 Entrant:
@@ -20,8 +20,6 @@ Entrant:
 - ~~View map is missing from Campsite Details~~ (Alex has done this, only thing left would maybe be to make it prettier?)
 - ~~A way to see the details of the Lottery are needed, Booking Period, Registration Period, the Dates the lottery is for~~ (Cesar did this)
 - ~~Booking as a whole~~
-- Change the colours on some of the booking screens to match the rest of the ui (Alex will do this)
-- Does Reservations work for Entrants?
 - ~~Being able to see the dates that you have for your reservation would be good, even just having a list of dates in the card would be good~~ (Cesar did this)
 - ~~QR scan is currently not linked up to the functioning QR in the old main menu under~~
 - ~~Profile currently displays nothing~~ (Cesar did this)
