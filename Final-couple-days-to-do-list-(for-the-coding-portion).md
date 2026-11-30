@@ -39,6 +39,6 @@ Owner:
 
 Admin:
 - Entrant View and Owner View buttons are needed (Cesar will do this)
-- It would be nice to get a "View Details" button onto the Browse Campsites feature to allow Admin's to actually see the details of the campsites, this would require a check or something like that to make sure that Admins can't join lotteries. If we want to remove this we'll just have to make sure to update the figma accordingly~~ (Elizabeth is working on this)
+- ~~It would be nice to get a "View Details" button onto the Browse Campsites feature to allow Admin's to actually see the details of the campsites, this would require a check or something like that to make sure that Admins can't join lotteries. If we want to remove this we'll just have to make sure to update the figma accordingly~~ (Elizabeth is working on this)
 - ~~Review Messages has nothing~~ (Dom is working on this) 
 - ~~Inbox does nothing~~ (Dom is working on this)
