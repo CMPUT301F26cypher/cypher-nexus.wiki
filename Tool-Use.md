@@ -1,4 +1,3 @@
-# Tool Use
 
 ## External Code References
 
