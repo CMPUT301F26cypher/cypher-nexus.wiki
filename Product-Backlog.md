@@ -20,7 +20,7 @@ The Story points express relative effort, complexity, and verification work. The
 
 **Halfway checkpoint:** **Yes** means proposed for release at the halfway checkpoint; **No** means proposed for the final release. A No does not remove a story from scope. Rows follow the supplied story IDs for traceability; they do not prescribe the implementation sequence.
 
-## Entrant — 26 stories
+## Entrant — 29 stories
 
 | Story ID | User story | Story points | Risk | Halfway checkpoint |
 | :--- | :--- | ---: | :--- | :---: |
@@ -54,7 +54,7 @@ The Story points express relative effort, complexity, and verification work. The
 | US 01.13.02 | As an entrant, I want to post a review for a campsite. | 3 | Medium | No |
 | US 01.14.01 | As an entrant, I want to message the campsite owner for a reservation that I have. | 3 | Medium | No |
 
-## Campsite owner — 24 stories
+## Campsite owner — 25 stories
 
 | Story ID | User story | Story points | Risk | Halfway checkpoint |
 | :--- | :--- | ---: | :--- | :---: |
@@ -84,7 +84,7 @@ The Story points express relative effort, complexity, and verification work. The
 | US 02.11.01 | As a campsite owner, I want entrants to confirm that they have read the campsite rules and policies before confirming their reservation. | 3 | Medium | Yes |
 | US 02.12.01 | As a campsite owner, I want to message a user who is reserving my campsite. | 5 | High | No |
 
-## Admin — 10 stories
+## Admin — 12 stories
 
 | Story ID | User story | Story points | Risk | Halfway checkpoint |
 | :--- | :--- | ---: | :--- | :---: |
