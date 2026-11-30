@@ -46,15 +46,12 @@ Alex:
 - finish the user stories from last week that didnt get finished due to having to do the ui diagram
 - Add the map view
 - Finish anything that still needs doing
-- Specifically 
-
-- fix the way My Campsites (to follow the way it is on figma)
-- are there other ramifications from the delete lottery that need to be accounted for?
-- need to make sure the an owner can make a new lottery for a campsite thats already had a completed one before, need to make sure this can't happen until booking period is over?
-- would be nice to make the ui for pick a campsite match the My Lotteries
-- redraw screen when join lottery is pressed so it can update
-- Owner lotteries screen needs update
-- Owner campsite screen needs booking
+- Specifically things I was looking at:
+- Review the UI mockup to make sure anything that's changed is reflected in the diagram
+- Complete Owner Lottery buttons (delete, update, participants)
+- Complete Owner Campsites (needs booking)
+- Connect the calendar with the lottery registration and Entrant booking
+- Connect Join Lottery for campsite details to the lottery functionality and make sure it works with LotteryWorker
 
 Dom:
 - Add inbox feature 
