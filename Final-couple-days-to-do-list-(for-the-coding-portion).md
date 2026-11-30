@@ -13,7 +13,7 @@ General:
 - ~~Change the colour of the buttons on the sign in screen to fit the rest of the app~~ (Cesar did this)
 - ~~Owner and Entrant need a sign out button, should look similar to the inbox button~~ (Cesar did this)
 - Campsites need prices
-- At some point during the most recent pr's the ability to create an account seems to have disappeared? Like clicking the final Create Account doesn't seem to do anything, maybe this was just an issue on Alex's end though
+- ~~At some point during the most recent pr's the ability to create an account seems to have disappeared? Like clicking the final Create Account doesn't seem to do anything, maybe this was just an issue on Alex's end though~~ (Seems to have fixed itself or maybe Alex was just going crazy)
 
 Entrant:
 - ~~On browse campsites the details button for campsites have different positions~~ (Cesar did this)
