@@ -31,6 +31,6 @@
 
 ### Project Part 4 Deliverables
 
-- [User Stories and Final Checkpoint Progress](https://github.com/CMPUT301F26cypher/cypher-nexus/wiki/User-Stories-Final-Checkpoint)
+- [Product Backlog](https://github.com/CMPUT301F26cypher/cypher-nexus/wiki/User-Stories-Final-Checkpoint)
 - [[Sprint Meetings Project Part 4]]
 - [[Final couple days to do list (for the coding portion)]]
