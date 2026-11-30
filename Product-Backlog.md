@@ -105,10 +105,10 @@ The Story points express relative effort, complexity, and verification work. The
 
 | Role | Total stories | Total points | Halfway stories | Halfway points | Final-release stories | Final-release points |
 | :--- | ---: | ---: | ---: | ---: | ---: | ---: |
-| Entrant | 26 | 96 | 18 | 62 | 8 | 34 |
-| Campsite owner | 24 | 89 | 13 | 48 | 11 | 41 |
-| Administrator | 10 | 41 | 1 | 3 | 9 | 38 |
-| **Total** | **60** | **226** | **32** | **113** | **28** | **113** |
+| Entrant | 29 | 107 | 18 | 62 | 8 | 34 |
+| Campsite owner | 25 | 92 | 13 | 48 | 11 | 41 |
+| Administrator | 12 | 53 | 1 | 3 | 9 | 38 |
+| **Total** | **66** | **252** | **32** | **113** | **28** | **113** |
 
 The halfway proposal focuses on the single-campsite reservation flow: campsite registration and details, search and filtering, lottery setup, waiting-list entry and withdrawal, automatic drawing, win/loss notifications, available dates, reservation confirmation, and active reservation records. It also includes entrant profile updates, device identification, notification preferences, policy viewing, rules acknowledgement, and administrator campsite browsing. The remaining stories are allocated to the final release. 
 
