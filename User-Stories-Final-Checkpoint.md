@@ -60,7 +60,7 @@ This page tracks all 66 user stories for the Campsite Reservation System. The **
 | US 02.07.03 | As a campsite owner, I want to see cancelled reservations for my campsite. | Low | 2 | | ✅ |
 | US 02.08.01 | As a campsite owner, I want to reject a reservation for my campsite. | High | 5 | | ✅ |
 | US 02.09.01 | As a campsite owner, I want to see who is on my lottery waiting list. | Medium | 3 | ✅ | ✅ |
-| US 02.10.01 | As a campsite owner, I want to notify the entrants on my lottery waiting list. | High | 5 | | |
+| US 02.10.01 | As a campsite owner, I want to notify the entrants on my lottery waiting list. | High | 5 | |✅ |
 | US 02.10.02 | As a campsite owner, I want to review the notifications I sent. | Medium | 3 | | ✅ |
 | US 02.11.01 | As a campsite owner, I want entrants to acknowledge my campsite rules and policies before they confirm a booking. | Medium | 3 | ✅ | ✅ |
 | US 02.12.01 | As a campsite owner, I want to message an entrant who is booking my campsite. | High | 5 | | ✅ |
