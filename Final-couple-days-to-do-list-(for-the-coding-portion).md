@@ -28,7 +28,7 @@ Entrant:
 
 Owner:
 - ~~Booking does nothing, this needs to wait for Booking on the Entrant side to be finished~~ (Alex has done this)
-- Save Image button isn't centred (Cesar is working on this)
+- ~~Save Image button isn't centred~~ (Cesar did this)
 - ~~Update Lottery does nothing~~ (Alex has done this)
 - When cancelling from the Calendar part of Update Lottery screen briefly shows OwnerAddLotteryScreen (Arpit will do this)
 - The "Add temp reservations" button will need to be removed before we submit (Arpit will do this)
@@ -39,7 +39,7 @@ Owner:
 
 
 Admin:
-- Entrant View and Owner View buttons are needed (Cesar will do this)
+- Entrant View and Owner View buttons are needed (Cesar is working on this)
 - ~~It would be nice to get a "View Details" button onto the Browse Campsites feature to allow Admin's to actually see the details of the campsites, this would require a check or something like that to make sure that Admins can't join lotteries. If we want to remove this we'll just have to make sure to update the figma accordingly~~ (Elizabeth is on working this, still need to update the figma)
 - ~~Review Messages has nothing~~ (Dom is working on this) 
 - ~~Inbox does nothing~~ (Dom is working on this)
