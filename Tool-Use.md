@@ -2,6 +2,7 @@
 ## External Code References
 
 ### ImageRepository.kt
+
 Reference:
 Kotlinlang, "readBytes"
 https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.io/read-bytes.html
