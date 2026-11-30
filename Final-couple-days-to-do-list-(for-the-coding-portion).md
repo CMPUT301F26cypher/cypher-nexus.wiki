@@ -21,7 +21,7 @@ Entrant:
 - ~~Booking as a whole~~
 - Change the colours on some of the booking screens to match the rest of the ui (Alex will do this)
 - Does Reservations work for Entrants?
-- Being able to see the dates that you have for your reservation would be good, even just having a list of dates in the card would be good
+- Being able to see the dates that you have for your reservation would be good, even just having a list of dates in the card would be good (Cesar is working on this)
 - ~~QR scan is currently not linked up to the functioning QR in the old main menu under~~
 - ~~Profile currently displays nothing~~ (Cesar did this)
 - ~~Inbox does nothing~~(Dom is working on this) 
@@ -39,7 +39,7 @@ Owner:
 
 
 Admin:
-- Entrant View and Owner View buttons are needed (Cesar is working on this)
+- ~~Entrant View and Owner View buttons are needed~~ (Cesar did this)
 - ~~It would be nice to get a "View Details" button onto the Browse Campsites feature to allow Admin's to actually see the details of the campsites, this would require a check or something like that to make sure that Admins can't join lotteries. If we want to remove this we'll just have to make sure to update the figma accordingly~~ (Elizabeth is on working this, still need to update the figma)
 - ~~Review Messages has nothing~~ (Dom is working on this) 
 - ~~Inbox does nothing~~ (Dom is working on this)
