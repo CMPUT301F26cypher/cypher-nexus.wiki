@@ -45,11 +45,14 @@ The Story points express relative effort, complexity, and verification work. The
 | US 01.07.02 | As an entrant, I want to receive confirmation of my campsite cancellation through a notification or a downloadable CSV. | 3 | Medium | No |
 | US 01.07.03 | As an entrant, I want to update my personal information, such as my name, email, and phone number, on my profile. | 5 | Medium | Yes |
 | US 01.08.01 | As an entrant, I want to delete my profile. | 5 | High | No |
+| US 01.08.02 | As an entrant, I want to add, update, or remove my profile image.| 5 | High | No |
 | US 01.09.01 | As an entrant, I want to be identified by my device so that I do not have to use a username and password. | 5 | High | Yes |
 | US 01.10.01 | As an entrant, I want to opt out of receiving notifications. | 2 | Medium | Yes |
 | US 01.11.01 | As an entrant, I want to see the app policy and guidelines. | 1 | Low | Yes |
 | US 01.12.01 | As an entrant, I want to view campsite details by scanning the promotional QR code. | 5 | Medium | No |
 | US 01.13.01 | As an entrant, I want to give a rating for a campsite. | 3 | Medium | No |
+| US 01.13.02 | As an entrant, I want to post a review for a campsite. | 3 | Medium | No |
+| US 01.14.01 | As an entrant, I want to message the campsite owner for a reservation that I have. | 3 | Medium | No |
 
 ## Campsite owner — 24 stories
 
@@ -68,6 +71,7 @@ The Story points express relative effort, complexity, and verification work. The
 | US 02.04.05 | As a campsite owner, I want to set the number of lottery winners. | 2 | Medium | Yes |
 | US 02.04.06 | As a campsite owner, I want to update my campsite lottery listing. | 5 | High | No |
 | US 02.04.07 | As a campsite owner, I want to optionally set a capacity for my lottery waiting list. | 3 | High | No |
+| US 02.04.08 | As a campsite owner, I want be able to list multiple campsites with other campsite owners in a lottery for a certain period. | 3 | Medium | No |
 | US 02.05.01 | As a campsite owner, I want the system to automatically draw winners after the registration period ends. | 8 | High | Yes |
 | US 02.06.01 | As a campsite owner, I want to view the currently booked dates for my campsite. | 3 | Medium | Yes |
 | US 02.07.01 | As a campsite owner, I want to view a list of active reservations. | 3 | Medium | Yes |
@@ -92,6 +96,8 @@ The Story points express relative effort, complexity, and verification work. The
 | US 03.06.01 | As an admin, I want to browse uploaded images so that I can remove them if necessary. | 3 | Medium | No |
 | US 03.07.01 | As an admin, I want to remove campsite owners who violate the app policy. | 8 | High | No |
 | US 03.08.01 | As an admin, I want to review logs of all notifications. | 3 | Medium | No |
+| US 03.09.01 | As an admin, I want to remove campsite ratings that violate app policy.| 6 | Medium | No |
+| US 03.10.01 | As an admin, I want to remove campsite reviews that violate app policy.| 6 | Medium | No |
 | US 03.11.01 | As an admin, I want to be able to act as a campsite owner and/or entrant using my administrator profile. | 5 | High | No |
 | US 03.12.01 | As an administrator, I want to review logs of all messages from campsite owners to entrants who reserved their campsite. | 3 | Medium | No |
 
