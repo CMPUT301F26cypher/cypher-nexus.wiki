@@ -2,11 +2,17 @@
 ## External Code References
 
 ### ImageRepository.kt
+Author/Quesiton: https://stackoverflow.com/q/53538112
+Title: "Is it safe to store small images in Firestore"
+Answer: https://stackoverflow.com/a/53538513
+Date: November 29, 2018
+License: CC-BY-SA 4.0
+- Used as to figure out how to save images into firebase
 
 Reference:
 Kotlinlang, "readBytes"
 https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.io/read-bytes.html
-- Used a a reference for undersanding how byte arrays work and how to use the assocaited methods
+- Used as a reference for undersanding how byte arrays work and how to use the assocaited methods
 
 ### CreateCSV.kt
 Reference:
