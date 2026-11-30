@@ -23,12 +23,12 @@ Entrant:
 - Does Reservations work for Entrants?
 - Being able to see the dates that you have for your reservation would be good, even just having a list of dates in the card would be good
 - ~~QR scan is currently not linked up to the functioning QR in the old main menu under~~
-- Profile currently displays nothing(cesar is working on this)
+- ~~Profile currently displays nothing~~ (Cesar did this)
 - ~~Inbox does nothing~~(Dom is working on this) 
 
 Owner:
 - ~~Booking does nothing, this needs to wait for Booking on the Entrant side to be finished~~ (Alex has done this)
-- Save Image button isn't centred (Cesar will do this)
+- Save Image button isn't centred (Cesar is working on this)
 - ~~Update Lottery does nothing~~ (Alex has done this)
 - When cancelling from the Calendar part of Update Lottery screen briefly shows OwnerAddLotteryScreen (Arpit will do this)
 - The "Add temp reservations" button will need to be removed before we submit (Arpit will do this)
