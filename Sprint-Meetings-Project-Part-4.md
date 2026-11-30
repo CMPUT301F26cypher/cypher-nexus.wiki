@@ -70,4 +70,18 @@ Dom:
 Elizabeth:
 - US 03.01.01: Admins can remove registered campsites
 - US 03.10.01, US 03.09.01, US 03.07.01: Admins can remove campsite reviews, ratigns, and owners, that violate the appy policy
+
+**Arpit:**
+
+* Entrant Reservations (Frames 61–65): Active / Past lists, View Campsite, and Cancel with a popup
+  * US 01.06.01, US 01.06.02: Entrant can view active and past reservations
+  * US 01.07.01: Entrant can cancel a reservation
+  * US 01.07.02: Entrant gets a cancellation confirmation by notification
+* Real-date calendar (replaces May 2027) for both owner and entrant
+  * Shared calendar with month arrows: CalendarDates, MonthCalendar, AvailabilitySchedule, AvailabilityRepository
+  * Owner Availability screen (Frames 22–23), also used by Update Lottery (Frames 26, 28)
+  * Entrant booking calendar switched to real dates (Frames 56–57); cancel and reject give the nights back
+* Removed the old May 2027 demo screens (AvailabilityScreen, EntrantBookingScreen, ReservationController)
+* Fixed Update Lottery: Cancel on the calendar no longer flashes the Add Lottery screen
+* Removed the TEMP "Add test reservations" button before submission
  
