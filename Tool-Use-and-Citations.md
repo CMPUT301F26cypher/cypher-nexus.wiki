@@ -1,4 +1,4 @@
-# Tool Use and Citations
+# Tool Use
 
 ## External Code References
 
