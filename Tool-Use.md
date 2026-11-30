@@ -2,7 +2,7 @@
 ## External Code References
 
 ### ImageRepository.kt
-Author/Quesiton: https://stackoverflow.com/q/53538112
+Author/Question: https://stackoverflow.com/q/53538112
 Title: "Is it safe to store small images in Firestore"
 Answer: https://stackoverflow.com/a/53538513
 Date: November 29, 2018
