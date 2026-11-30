@@ -12,6 +12,7 @@ General:
 - ~~Making the first screen you see when you log in the sign in menu~~ (Cesar did this)
 - ~~Change the colour of the buttons on the sign in screen to fit the rest of the app~~ (Cesar did this)
 - ~~Owner and Entrant need a sign out button, should look similar to the inbox button~~ (Cesar did this)
+- Campsites need prices
 
 Entrant:
 - ~~On browse campsites the details button for campsites have different positions~~ (Cesar did this)
