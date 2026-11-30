@@ -34,6 +34,7 @@ Owner:
 - ~~Inbox does nothing~~(Dom is working on this) 
 - ~~you can make a lottery for a campsite that still has an active booking period~~ (Alex has done this)
 - Cancelled reservations shows cancelled reservations for ALL owners
+- Past reservations shows past reservations for ALL owners
 
 
 Admin:
