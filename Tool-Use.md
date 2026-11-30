@@ -16,7 +16,7 @@ License: CC-BY-SA 4.0
 Reference:
 Kotlinlang, "readBytes"
 https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.io/read-bytes.html
-- Used as a reference for undersanding how byte arrays work and how to use the assocaited methods
+- Used as a reference for understanding how byte arrays work and how to use the associated methods
 
 ### CreateCSV.kt
 Reference:
