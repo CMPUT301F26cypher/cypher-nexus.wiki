@@ -6,7 +6,6 @@ Alex:
 - US 02.04.07 - set capacity for lottery waiting list (optionally)
 - US 01.01.06 - join an active lottery from campsite details screen
 - geolocation stuff
-- 
 
 Dom:
 - US 01.05.01 - As an entrant, I want to receive confirmation of my campsite reservation
@@ -43,15 +42,12 @@ Cesar:
 
 Sprint 2 (Nov.24 - Nov.30):
 
-General things:
-- Sign out button
-- Browse Campsites Details button being at weird orientation?
-- should Admins be able to remove other Admins?
-- QR Scan page has nothing
-- Profile page has nothing
-- would be good to show on campsite details for a lottery what days are available for registration
-
 Alex:
+- finish the user stories from last week that didnt get finished due to having to do the ui diagram
+- Add the map view
+- Finish anything that still needs doing
+- Specifically 
+
 - fix the way My Campsites (to follow the way it is on figma)
 - are there other ramifications from the delete lottery that need to be accounted for?
 - need to make sure the an owner can make a new lottery for a campsite thats already had a completed one before, need to make sure this can't happen until booking period is over?
